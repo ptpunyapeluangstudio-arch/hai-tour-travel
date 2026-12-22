@@ -184,3 +184,4 @@ picture{display:contents}
 .pk article[hidden]{display:none}
 .hero .btn.o{background:#0a1a2f8c}
 @media(min-width:561px) and (max-width:1120px){.hero::after{background:linear-gradient(90deg,#062347f0,#07305cc7 48%,#07305c26 88%),linear-gradient(0deg,#0a1a2fa6,#0a1a2f00 26%)}.hero .sig{display:none}}
+@media(max-width:359px){.brand{font-size:18px;gap:9px}.brand img{width:54px}.brand small{font-size:12px;white-space:nowrap}header .w{gap:8px}}
