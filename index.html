@@ -7,167 +7,14 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="img/emblem.png">
 <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light;--navy:#0a1a2f;--navy2:#142b4d;--gold:#e5b04a;--pale:#f7d58c;--deep:#855809;--sand:#faf6ec;--ink:#14233a;--mute:#53607a;--line:#e5dcc8;--r:16px;--btn:linear-gradient(100deg,#f7d58c,#e0a53a)}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
-img{display:block;max-width:100%}
-h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
-h1{font-size:clamp(42px,6vw,76px);line-height:1}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px}
-.sc{font-family:"Kaushan Script",cursive;font-weight:400;color:var(--gold);display:block}
-.sand .sc,.white .sc{color:var(--deep)}
-p{margin:0}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.w{width:min(1240px,100% - 40px);margin-inline:auto}
-section{padding-block:clamp(56px,7vw,96px)}
-.navy{background:var(--navy);color:#fff}.sand{background:var(--sand)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:50px;padding:8px 26px;border:0;border-radius:99px;background:var(--btn);color:var(--navy);font-weight:700;text-decoration:none;cursor:pointer;transition:filter .2s,transform .2s}
-.btn:hover{filter:brightness(1.07);transform:translateY(-1px)}
-.btn.o{background:none;border:1.5px solid var(--gold);color:var(--gold)}
-.head{max-width:680px;margin:0 auto 44px;text-align:center}.head h2+p{margin-top:14px}.head p{color:var(--mute)}.navy .head p{color:#c9d3e4}
-.note{font-size:14px;color:var(--mute);margin-top:22px;text-align:center}
-.cov{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s}
-.shade{position:relative;isolation:isolate;overflow:hidden;color:#fff}
-.shade::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#0a1a2ff5,#0a1a2fb0 34%,#0a1a2f00 66%)}
-.shade:hover>.cov{transform:scale(1.05)}
-
-.demo{background:var(--gold);color:var(--navy);text-align:center;font-size:14px;font-weight:600;padding:7px 16px}
-header{position:sticky;top:0;z-index:20;margin-bottom:-80px;background:linear-gradient(#0a1a2fd9,#0a1a2f73);color:#fff;transition:background .3s}header.solid{background:var(--navy);box-shadow:0 6px 24px #0a1a2f40}
-header .w{display:flex;align-items:center;gap:22px;height:80px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:700 21px/1.1 "Source Serif 4",serif;margin-right:auto}
-.brand img{width:78px}.brand small{display:block;font:500 13px/1.4 "Plus Jakarta Sans",sans-serif;color:var(--pale)}
-nav{display:flex}nav a{padding:12px 13px;text-decoration:none;font-size:15px;font-weight:500;border-bottom:2px solid #0000}nav a:hover,nav a.on{color:var(--gold);border-color:var(--gold)}
-#mb{display:none;width:46px;height:46px;border:1px solid #ffffff40;border-radius:50%;background:none;color:#fff;place-items:center;cursor:pointer}
-
-.hero{position:relative;isolation:isolate;color:#fff;padding:calc(80px + clamp(48px,7vw,100px)) 0 160px;overflow:hidden}
-.hero .cov{object-position:60% 50%}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#062347f0,#07305cb8 30%,#07305c00 62%),linear-gradient(0deg,#0a1a2fa6,#0a1a2f00 26%)}
-.hero .w{position:relative;display:grid;gap:24px;justify-items:start}
-.kick{display:flex;align-items:center;gap:14px;color:var(--pale);font-weight:600;font-size:16px}.kick i{width:5px;height:5px;border-radius:50%;background:var(--gold)}
-.lin{display:flex;justify-content:center;align-items:center;gap:16px;color:var(--gold);font-weight:600;font-size:15px;margin-bottom:10px}.lin::before,.lin::after{content:"";width:48px;height:1.5px;background:currentColor}.sand .lin,.white .lin,#paket .lin{color:var(--deep)}.navy .head .lin{color:var(--gold)}.head p.lin{margin-top:0}
-.hero .sc{font-size:1.22em;line-height:1.08;margin:.02em 0 .08em}
-.hero p{font-size:18px;max-width:44ch}
-.row{display:flex;flex-wrap:wrap;gap:14px}
-.hero .sig{position:absolute;right:0;bottom:-20px;font:400 30px/1.2 "Kaushan Script",cursive;transform:rotate(-7deg);text-shadow:0 2px 14px #0a1a2f;max-width:none}
-.quick{position:relative;z-index:3;margin-top:-78px;background:#fff;border-radius:var(--r);box-shadow:0 18px 50px #0a1a2f38;padding:24px;display:grid;grid-template-columns:1fr 1.2fr 1fr auto;gap:14px;align-items:end}
-label{display:grid;gap:6px;font-size:14px;font-weight:600}
-input:not([type=checkbox]),select,textarea{width:100%;min-height:50px;padding:10px 14px;border:1px solid #cfc6b1;border-radius:10px;background:#fff;color:var(--ink);font-size:16px;font-weight:400}
-
-.serv{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
-.serv a{display:grid;gap:10px;align-content:start;justify-items:center;text-align:center;padding:12px 18px;text-decoration:none;border-left:1px solid var(--line)}.serv a:first-child{border:0}
-.serv svg{width:42px;height:42px;stroke-width:1.4;color:var(--deep);transition:transform .2s}.serv a:hover svg{transform:translateY(-4px)}
-.serv h3{font-size:18px}.serv p{font-size:15px;color:var(--mute)}.serv b{color:var(--deep);font-size:15px;margin-top:auto}
-.white{padding-bottom:64px}
-
-.leaf{position:relative;isolation:isolate;overflow:hidden}
-.leaf>svg{position:absolute;z-index:-1;top:-40px;width:clamp(170px,24vw,330px);height:auto;stroke:none;fill:#1f3f6b}
-.leaf>svg:first-child{left:-50px}.leaf>svg:nth-child(2){right:-50px;transform:scaleX(-1)}
-.pm{position:absolute;z-index:-1;top:-14px;left:-14px;width:clamp(120px,21vw,300px)}.pm.r{left:auto;right:-14px;transform:scaleX(-1)}.navy.leaf>svg{opacity:.55}
-.dest{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.dest article{border-radius:var(--r);display:grid}.lv{position:absolute;z-index:2;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:#0a1a2f66;color:#fff;display:grid;place-items:center;cursor:pointer}.lv[aria-pressed=true]{color:var(--gold)}.lv[aria-pressed=true] svg{fill:currentColor}.lv svg{width:24px;height:24px}
-.sv{display:flex;justify-content:center;margin-top:30px}
-.dest .card,.dest .own{display:grid;align-content:end;gap:5px;min-height:330px;padding:18px;border:1px solid #e5b04a99;border-radius:var(--r);background:none;text-align:left;cursor:pointer}
-.dest h3{display:flex;align-items:center;gap:8px}.dest h3 svg{color:var(--gold)}
-.dest small{font-size:14px;padding-right:48px;line-height:1.45}
-.go{position:absolute;right:16px;bottom:16px;width:40px;height:40px;border-radius:50%;background:var(--btn);color:var(--navy);display:grid;place-items:center}
-.dest .own{border-style:dashed;align-content:center;justify-items:center;text-align:center;color:#fff;gap:12px}.dest .own small{padding:0}.dest .own svg{width:44px;height:44px;color:var(--gold);stroke-width:1.3}.dest .own:hover{background:var(--navy2)}
-
-.style{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding-top:30px}
-.style article{position:relative}
-.style .shade{border-radius:var(--r);min-height:400px;display:grid;align-content:end;justify-items:center;text-align:center;gap:10px;padding:26px}
-.style .shade p{max-width:28ch;margin-bottom:8px}
-.ring{position:absolute;z-index:2;top:-32px;left:50%;margin-left:-32px;width:64px;height:64px;border-radius:50%;background:var(--navy);border:2px solid var(--gold);color:var(--gold);display:grid;place-items:center}.ring svg{width:30px;height:30px}
-
-.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
-.tabs button{min-height:46px;padding:0 22px;border-radius:99px;border:1px solid var(--navy);background:none;font-weight:600;cursor:pointer}
-.tabs [aria-pressed=true]{background:var(--navy);color:var(--pale)}
-.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.pk article{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;background:#fff;transition:box-shadow .2s}.pk article:hover{box-shadow:0 14px 36px #0a1a2f24}
-.pk .im{position:relative}.pk .im img{width:100%;height:220px;object-fit:cover}
-.pk em{position:absolute;top:14px;left:14px;background:var(--gold);color:var(--navy);font-style:normal;font-weight:700;font-size:14px;padding:4px 12px;border-radius:99px}
-.pk .in{padding:22px;display:grid;gap:10px;flex:1;align-content:start;grid-template-rows:auto auto 1fr auto}
-.pk .in>p{color:var(--mute);font-size:15px}.pk span{display:flex;gap:8px;align-items:center;font-weight:600;font-size:15px;color:var(--deep)}
-.pr{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:16px;margin-top:6px}
-.pr div{font-size:14px;color:var(--mute)}.pr b{display:block;font:700 23px/1.2 "Source Serif 4",serif;color:var(--ink)}
-.pr .btn{min-height:44px;padding:6px 20px}
-
-.band{padding-block:36px}.band::after{background:linear-gradient(90deg,#0a1a2f,#0a1a2fe0 55%,#0a1a2f66)}
-.band .w{display:grid;grid-template-columns:auto 1fr 1.25fr;gap:20px 40px;align-items:center}
-.pp{display:flex;align-items:center;gap:22px}.pp svg{width:84px;height:84px;stroke-width:1.6;color:var(--gold)}
-.band .sc{font-size:34px;line-height:1.2;padding-right:40px;border-right:1px solid var(--gold)}
-.band form{display:flex}.band input{border-radius:10px 0 0 10px!important;border:0!important}.band .btn{border-radius:0 10px 10px 0;white-space:nowrap}
-
-.rent{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:26px;align-items:start}
-#fleet{display:grid;grid-template-columns:1fr 1fr;gap:16px}#fleet.tri{grid-template-columns:repeat(3,1fr)}
-#fleet button{position:relative;border:2px solid var(--line);border-radius:var(--r);background:#fff;padding:18px;display:grid;gap:8px;align-content:start;text-align:left;cursor:pointer}
-#fleet button:hover{border-color:var(--gold)}#fleet [aria-pressed=true]{border-color:var(--navy);box-shadow:0 10px 28px #0a1a2f24}
-#fleet img{width:100%;height:140px;object-fit:contain;margin-top:20px}
-#fleet i{font-style:normal;font-size:14px;color:var(--mute)}#fleet b{font-size:18px}#fleet b small{font-weight:400;font-size:14px;color:var(--mute)}
-#fleet em{position:absolute;top:12px;left:12px;background:var(--navy);color:var(--pale);font-style:normal;font-weight:600;font-size:13px;padding:3px 11px;border-radius:99px}
-.calc{position:sticky;top:100px;border-radius:var(--r);padding:26px;display:grid;gap:14px}
-.calc .ck{display:flex;align-items:center;gap:12px;font-weight:500;min-height:44px}.ck input{width:22px;height:22px;accent-color:var(--gold);flex:none}
-.tot{border-top:1px solid #ffffff40;padding-top:14px}.tot b{display:block;font:700 34px/1.2 "Source Serif 4",serif;color:var(--gold)}.tot p{font-size:14px;color:#c9d3e4}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-
-.about{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
-.pic{position:relative;padding-bottom:60px}.pic>img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--r)}
-.pic div{position:absolute;right:0;bottom:0;width:min(84%,400px);background:var(--navy);color:#fff;padding:24px;border-radius:var(--r);border:6px solid #fff}
-.pic h3{color:var(--gold);margin-bottom:8px}.pic p{font-size:15px}
-.txt{display:grid;gap:20px;justify-items:start}.txt>p{color:var(--mute)}
-ul.ok{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}ul.ok li{display:flex;gap:10px;font-weight:600;font-size:15px}ul.ok svg{color:var(--deep);margin-top:2px}
-
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
-.steps li{border-top:2px solid var(--gold);padding-top:20px}.steps svg{width:36px;height:36px;color:var(--gold);stroke-width:1.4}.steps h3{margin:10px 0 6px}.steps p{color:#c9d3e4;font-size:15.5px}
-
-.faq{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:start}
-.faq form{background:#fff;border:1px solid var(--line);padding:clamp(20px,3vw,32px);border-radius:var(--r);display:grid;gap:14px}
-details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px}.faq h2{margin-bottom:26px}
-summary{list-style:none;cursor:pointer;padding:16px 20px;font-weight:600;display:flex;justify-content:space-between;gap:16px;align-items:center}
-summary::-webkit-details-marker{display:none}details[open] summary{background:var(--navy);color:#fff;border-radius:11px 11px 0 0}
-details[open] svg{transform:rotate(180deg)}details p{padding:16px 20px;color:var(--mute)}
-
-footer{background:var(--navy);color:#d5dcea;padding:60px 0 24px;border-top:3px solid var(--gold)}
-.ft{display:grid;grid-template-columns:220px .8fr .7fr 1.1fr 1.5fr;gap:34px}
-footer h3{color:var(--gold);margin-bottom:12px;font-size:19px}
-footer .ft a:not(.btn){display:block;padding:7px 0;text-decoration:none}footer .ft a:not(.btn):hover{color:var(--gold)}
-footer .logo{width:220px;border-radius:12px}.ft p{display:flex;gap:10px;margin-bottom:12px}.ft p svg{color:var(--gold);margin-top:3px}
-.end{border-top:1px solid #e5b04a66;margin-top:36px;padding-top:20px;font-size:13.5px;line-height:1.7}
-
-dialog{border:0;border-radius:20px;padding:0;width:min(560px,calc(100% - 32px));max-height:88vh;color:var(--ink)}dialog::backdrop{background:#0a1a2fc7}
-#dlg>img{width:100%;height:230px;object-fit:cover}#dlg .in{padding:26px;display:grid;gap:14px;justify-items:start}#dlg ul{margin:0;padding-left:20px}
-#dlg pre{width:100%;margin:0;padding:16px;background:var(--sand);border-radius:12px;font:15px/1.6 "Plus Jakarta Sans",sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}#dlg .note{margin:0;text-align:left}
-#x{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;cursor:pointer}
-
-@media(max-width:1120px){
- #mb{display:grid}nav{display:none;position:absolute;inset:80px 0 auto;background:var(--navy);flex-direction:column;padding:12px 20px 20px;border-top:1px solid #ffffff2e}nav.show{display:flex}nav a{padding:13px 10px;font-size:17px}
- .rent{grid-template-columns:1fr}.calc{position:static}.ft{grid-template-columns:1fr 1fr}
- .band .w{grid-template-columns:auto 1fr}.band form{grid-column:1/-1}
-}
-@media(max-width:900px){
- .quick{grid-template-columns:1fr 1fr}.dest,.pk,.steps{grid-template-columns:1fr 1fr}.about,.faq{grid-template-columns:1fr}
- .serv{grid-template-columns:repeat(6,1fr);gap:26px 0}.serv a{grid-column:span 2}.serv a:nth-child(n+4){grid-column:span 3}.serv a:nth-child(4){border:0}
- .style{grid-template-columns:1fr;gap:54px}.style .shade{min-height:320px}
-}
-@media(max-width:560px){
- header .btn{display:none}.brand{font-size:19px}.brand img{width:64px}
- .hero{padding-bottom:130px}.hero .sig{display:none}.hero::after{background:linear-gradient(0deg,#0a1a2fe6,#0a1a2f8c 60%,#0a1a2f73)}
- .quick,.pk,.two,.steps,.ft,ul.ok,.band .w{grid-template-columns:1fr}
- .serv{display:block}.serv a,.serv a:first-child{grid-template-columns:42px 1fr;text-align:left;justify-items:start;gap:2px 16px;border:0;border-bottom:1px solid var(--line);padding:16px 0}.serv svg{grid-row:span 3}
- .dest .card,.dest .own{width:100%}.dest{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding-inline:20px;scroll-padding:20px}.dest>*{flex:0 0 78%;scroll-snap-align:start}
- #fleet,#fleet.tri{grid-template-columns:1fr 1fr;gap:12px}#fleet button{padding:12px}#fleet img{height:96px;margin-top:22px}#fleet h3{font-size:17px}#fleet b{font-size:16px}
- .band .sc{border:0;padding:0}.band form{display:grid;gap:10px}.band input,.band .btn{border-radius:10px!important}
- .leaf>svg{opacity:.3!important}.pm{width:104px}.head h2 .sc{font-size:.94em}
-}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style></head><body>
+<link rel="stylesheet" href="style.css?v=2"></head><body>
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
 <symbol id="ar" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
 <symbol id="dn" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
 <symbol id="mn" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
 <symbol id="cl" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
 <symbol id="ck" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+<symbol id="no" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></symbol>
 <symbol id="tm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
 <symbol id="pl" viewBox="0 0 24 24"><path d="M10 13 3 10l1.500-1.500 7 .5L16 4.500c1.200-1.200 3-1.800 3.800-1s.2 2.600-1 3.800L14.500 12l.5 7-1.500 1.500-3-7-3 3V19L6 20.500 5 18l-2-1.500L4.500 15H7z"/></symbol>
 <symbol id="ky" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.500"/><path d="M11.500 11.500 20 3M16 7l3 3"/></symbol>
@@ -192,7 +39,7 @@ dialog{border:0;border-radius:20px;padding:0;width:min(560px,calc(100% - 32px));
 <section class="hero" id="beranda"><img class="cov" src="img/atuh.jpg" alt="Pantai bertebing dengan laut biru kehijauan"><div class="w">
 <div class="kick">Wisata<i></i>Rental<i></i>Antar jemput bandara</div>
 <h1>Saatnya <span class="sc">Menjelajah</span> Indonesia</h1>
-<p>Paket wisata, rental mobil dan motor, sampai antar jemput bandara. Semua kebutuhan perjalanan Anda diurus satu tim dari Cirebon.</p>
+<p>Tinggal bilang mau ke mana dan berapa orang. Paket wisata, kendaraan, driver, sampai jemputan bandara diurus satu tim dari Cirebon.</p>
 <div class="row"><a class="btn" href="#paket">Lihat paket wisata<svg><use href="#ar"/></svg></a><a class="btn o" href="#rental">Hitung sewa kendaraan</a></div>
 <p class="sig" aria-hidden="true">Tinggal berangkat,<br>sisanya kami urus<svg viewBox="0 0 220 22" style="display:block;width:210px;height:22px;stroke:var(--gold);stroke-width:3"><path d="M4 12C70 2 150 2 214 7M40 19c50-7 100-8 140-6"/></svg></p></div></section>
 <div class="w"><form class="quick" id="fq"><label for="q-nama">Nama<input id="q-nama" autocomplete="name" placeholder="Nama Anda" required></label>
@@ -205,24 +52,32 @@ dialog{border:0;border-radius:20px;padding:0;width:min(560px,calc(100% - 32px));
 
 <section class="sand leaf"><img class="pm" src="img/palem.svg" alt=""><img class="pm r" src="img/palem.svg" alt=""><div class="w"><div class="head"><p class="lin">Rencanakan liburan</p><h2>Liburan seperti apa <span class="sc">yang Anda inginkan?</span></h2><p>Pilih suasananya, kami tunjukkan paket yang cocok.</p></div><div class="style" id="style"></div></div></section>
 
-<section id="paket"><div class="w"><div class="head" style="margin-bottom:28px"><p class="lin">Paket wisata</p><h2>Jelajahi Lombok bersama kami</h2><p>Harga per orang, sudah termasuk transport selama tur, driver lokal, dan tiket masuk.</p></div>
-<div class="tabs" id="ptabs" role="group" aria-label="Jenis paket"></div><div class="pk" id="pk"></div><p class="note">Nama paket, harga, dan rute masih contoh. Perjalanan ke Lombok belum termasuk.</p></div></section>
+<section id="paket"><div class="w"><div class="head" style="margin-bottom:28px"><p class="lin">Paket wisata</p><h2>Mau sehari, mau seminggu, <span class="sc">ada paketnya</span></h2><p>Buka rencana perjalanannya, lihat apa saja yang sudah termasuk, lalu sesuaikan dengan kebutuhan Anda.</p></div>
+<div class="tabs" id="ptabs" role="group" aria-label="Jenis paket"></div><p class="pinfo" id="pinfo"></p><div class="pk" id="pk"></div><div class="more" id="pmore"></div><p class="note">Paket, harga, dan rute masih contoh, foto sebagai ilustrasi. Paket Lombok belum termasuk perjalanan ke Lombok.</p></div></section>
 
-<section class="shade band"><img class="cov" src="img/dieng.jpg" alt=""><div class="w"><div class="pp"><svg><use href="#ps"/></svg><span class="sc">Punya tujuan<br>sendiri?</span></div><p>Sebutkan tempat yang ingin dikunjungi. Kami bantu susun rute dan kendaraannya.</p>
+<section class="sand" id="rombongan"><div class="w"><div class="head"><p class="lin">Jalan bareng</p><h2>Berangkat ramai-ramai, <span class="sc">tetap rapi</span></h2><p>Semakin banyak orang, semakin banyak yang perlu diatur. Serahkan jadwal dan kendaraannya kepada kami.</p></div><div class="grp" id="grp"></div></div></section>
+
+<section id="cirebon"><div class="w local"><div class="lpic"><img src="img/batik.jpg" alt="Tangan pengrajin menggambar motif batik dengan canting" loading="lazy"><p class="sc">Sugeng rawuh<br>di Cirebon</p></div><div class="txt"><h2>Sedang di Cirebon? Mulai dari sini</h2><p>Cirebon sering hanya dilewati, padahal satu hari penuh pun terasa kurang. Ini tempat yang biasanya kami sarankan untuk tamu yang baru pertama datang.</p><dl id="lok"></dl><button class="btn" data-p="0">Lihat City Tour Cirebon<svg><use href="#ar"/></svg></button></div></div></section>
+
+<section class="shade band"><img class="cov" src="img/dieng.jpg" alt=""><div class="w"><div class="pp"><svg><use href="#ps"/></svg><span class="sc">Punya tujuan<br>sendiri?</span></div><p>Tidak menemukan yang pas? Ceritakan saja idenya, sekasar apa pun. Kami rapikan jadi rute lengkap dengan kendaraan dan perkiraan biaya.</p>
 <form id="fb"><input id="b-tujuan" aria-label="Tujuan yang diinginkan" placeholder="Contoh: Dieng, 2 hari, 10 orang" required><button class="btn">Konsultasi<svg><use href="#ar"/></svg></button></form></div></section>
 
 <section class="sand" id="rental"><div class="w"><div class="head" style="margin-bottom:28px"><p class="lin">Armada kami</p><h2>Rental mobil dan motor</h2><p>Pilih layanan dan kendaraan, estimasi biayanya langsung terhitung.</p></div>
 <div class="tabs" id="rtabs" role="group" aria-label="Jenis rental"></div>
-<div class="rent"><div id="fleet"></div><form class="calc navy" id="fr2"><h3>Estimasi biaya sewa</h3>
+<div class="rent"><div><div id="fleet"></div><div class="inc" id="inc"></div></div><form class="calc navy" id="fr2"><h3>Estimasi biaya sewa</h3>
 <label for="c-v">Kendaraan<select id="c-v"></select></label>
 <div class="two"><label for="c-d">Lama (hari)<input id="c-d" type="number" min="1" max="30" value="1" required></label><label for="c-t">Mulai<input id="c-t" type="date" required></label></div>
+<div class="two" id="opsi" hidden><label for="c-dur">Durasi per hari<select id="c-dur"><option value="12">12 jam</option><option value="18">18 jam</option></select></label><label for="c-area">Area<select id="c-area"><option value="dalam">Dalam kota</option><option value="luar">Luar kota</option></select></label></div>
 <label class="ck" for="c-air"><input id="c-air" type="checkbox"><span>Antar jemput di bandara (+Rp 50.000)</span></label>
 <div class="tot"><b id="c-total"></b><p id="c-break"></p></div>
 <button class="btn">Pesan kendaraan<svg><use href="#ar"/></svg></button><p id="c-info" style="font-size:14px;color:#c9d3e4"></p></form></div>
-<p class="note">Harga dan unit masih contoh. Ketersediaan dikonfirmasi admin saat pemesanan.</p></div></section>
+<div class="more"><a class="btn d" href="syarat.html">Baca syarat sewa lengkap<svg><use href="#ar"/></svg></a></div>
+<p class="note">Harga, unit, dan ketentuan masih contoh. Ketersediaan dikonfirmasi admin saat pemesanan.</p></div></section>
+
+<section class="navy" id="bandara"><div class="w air"><div class="txt"><h2>Turun pesawat, <span class="sc">langsung ada yang jemput</span></h2><p>Tidak perlu mencari kendaraan sambil menarik koper. Kirim nomor penerbangan Anda, kami sesuaikan jam jemputnya.</p><ul class="ok" id="airok"></ul><button class="btn" data-m="Antar Jemput Bandara">Pesan antar jemput<svg><use href="#ar"/></svg></button></div><div><h3>Kapan waktu terbaik berangkat?</h3><dl id="musim"></dl><p class="sm">Perkiraan umum. Kondisi cuaca dan jam buka tempat wisata dicek lagi menjelang berangkat.</p></div></div></section>
 
 <section id="tentang"><div class="w about"><div class="pic"><img src="img/kebunteh.jpg" alt="Hamparan kebun teh di pegunungan"><div><h3>Berangkat dari Cirebon</h3><p>HAI Tour &amp; Travel berada di bawah naungan PT Haji Abdullah Iman Cirebon (PT HAI Cirebon).</p></div></div>
-<div class="txt"><h2>Teman perjalanan Anda, dari rencana sampai pulang</h2><p>Kami adalah biro perjalanan wisata yang berkantor di Gegesik, Kabupaten Cirebon. Perjalanan keluarga, rombongan, maupun kantor bisa diurus sekaligus: tujuan wisata, kendaraan, driver, dan transfer bandara.</p>
+<div class="txt"><h2>Teman perjalanan Anda, dari rencana sampai pulang</h2><p>Kami adalah biro perjalanan wisata yang berkantor di Gegesik, Kabupaten Cirebon. Kami percaya liburan yang baik dimulai jauh sebelum hari berangkat, yaitu dari rencana yang jelas dan harga yang dijelaskan di depan.</p><p>Karena itu wisata, kendaraan, driver, dan jemputan bandara kami urus dalam satu tempat. Anda cukup bicara dengan satu admin, dari pertanyaan pertama sampai tiba kembali di rumah.</p>
 <ul class="ok" id="ok"></ul><a class="btn" href="#kontak">Hubungi kami<svg><use href="#ar"/></svg></a></div></div></section>
 
 <section class="navy"><div class="w"><div class="head"><p class="lin">Cara pesan</p><h2>Pesan dalam empat langkah</h2></div><ol class="steps" id="steps"></ol></div></section>
@@ -236,7 +91,7 @@ dialog{border:0;border-radius:20px;padding:0;width:min(560px,calc(100% - 32px));
 <button class="btn">Susun pesan WhatsApp<svg><use href="#ar"/></svg></button></form></div></section>
 </main>
 <footer><div class="w"><div class="ft"><img class="logo" src="img/logo.jpg" alt="Logo HAI MR B Tour & Travel, One Stop Tourism Service">
-<div><h3>Menu</h3><a href="#destinasi">Destinasi</a><a href="#paket">Paket wisata</a><a href="#rental">Rental kendaraan</a><a href="#tentang">Tentang kami</a></div>
+<div><h3>Menu</h3><a href="#destinasi">Destinasi</a><a href="#paket">Paket wisata</a><a href="#rombongan">Perjalanan rombongan</a><a href="#rental">Rental kendaraan</a><a href="syarat.html">Syarat sewa</a><a href="#tentang">Tentang kami</a></div>
 <div><h3>Destinasi</h3><span id="fd"></span></div>
 <div><h3>Perusahaan</h3>PT Haji Abdullah Iman Cirebon (PT HAI Cirebon)</div>
 <div><h3>Kontak</h3><p><svg><use href="#mp"/></svg><span>Jl. Blok V, Desa Gegesik Kidul, Kecamatan Gegesik, Kabupaten Cirebon 45164</span></p><p><svg><use href="#ch"/></svg><span id="wa">Nomor WhatsApp menyusul</span></p><a class="btn" style="margin-top:8px" href="#kontak">Pesan sekarang<svg><use href="#ar"/></svg></a></div></div>
@@ -247,14 +102,28 @@ dialog{border:0;border-radius:20px;padding:0;width:min(560px,calc(100% - 32px));
 // ===== DATA YANG PERLU DIGANTI =====
 // Nomor WhatsApp klien, format 62xxxxxxxxxx
 const WA='';
-// Paket: nama, foto, durasi, harga per orang, fasilitas, suasana, label
+// Paket: nama, foto, durasi, harga per orang, cerita singkat, jenis, label, rencana perjalanan, sudah termasuk
+const TUR='Transport selama tur, driver, tiket masuk', INAP='Transport, driver, penginapan, sarapan, tiket masuk', ROM='Bus atau minibus, driver, pendamping rombongan, tiket masuk';
 const P=[
- ['Snorkeling 3 Gili','perahu','1 hari',450000,'Kapal, alat snorkel, makan siang',['Santai'],'Terlaris'],
- ['Lombok Selatan & Mandalika','aan','1 hari',375000,'Desa Sade, Kuta, Tanjung Aan, Bukit Merese',['Budaya','Santai']],
- ['Air Terjun & Tetebatu','airterjun','1 hari',400000,'Benang Kelambu, sawah Tetebatu',['Petualangan']],
- ['Lombok Explore','gili','3 hari 2 malam',1850000,'Hotel, mobil + driver, tour Gili',['Santai','Budaya'],'Rekomendasi'],
- ['Honeymoon Lombok','senja','4 hari 3 malam',4900000,'Resor Gili & Senggigi, makan malam romantis',['Santai']],
- ['Trekking Rinjani via Sembalun','rinjani','3 hari 2 malam',2400000,'Guide, porter, tenda, makan',['Petualangan']]];
+ ['City Tour Cirebon','batik','1 hari',250000,'Pagi di keraton, siang makan empal gentong, sore pulang membawa batik Trusmi.',['Budaya'],'Dekat dari rumah',['Keraton Kasepuhan, Gua Sunyaragi, makan siang empal gentong, lalu belanja di Trusmi'],TUR],
+ ['Ziarah Sunan Gunung Jati','ziarah','1 hari',200000,'Ziarah yang tenang bersama keluarga atau majelis taklim, tanpa terburu-buru.',['Ziarah','Rombongan'],'',['Makam Sunan Gunung Jati, Masjid Agung Sang Cipta Rasa, dan Keraton Kasepuhan'],ROM],
+ ['Bandung & Lembang','tangkuban','2 hari 1 malam',1040000,'Udara sejuk, kawah, hutan pinus, dan waktu khusus untuk berburu oleh-oleh.',['Santai'],'Cocok untuk keluarga',['Cirebon ke Lembang, Tangkuban Parahu, Orchid Forest Cikole','Jalan pagi, pusat oleh-oleh Bandung, kembali ke Cirebon'],INAP],
+ ['Yogyakarta & Borobudur','borobudur','3 hari 2 malam',1350000,'Candi, jalan malam di Malioboro, dan gudeg hangat untuk sarapan.',['Budaya','Santai'],'',['Cirebon ke Yogyakarta, sore di Malioboro','Candi Borobudur dan Candi Prambanan','Keraton Yogyakarta, belanja oleh-oleh, perjalanan pulang'],INAP],
+ ['Dataran Tinggi Dieng','dieng','3 hari 2 malam',1500000,'Bangun sebelum subuh, lalu melihat matahari muncul di atas lautan awan.',['Petualangan','Budaya'],'',['Cirebon ke Dieng, istirahat di penginapan','Matahari terbit Sikunir, Telaga Warna, Kawah Sikidang','Candi Arjuna, belanja carica, perjalanan pulang'],INAP],
+ ['Bromo & Malang','bromo','4 hari 3 malam',1950000,'Naik jip ke Penanjakan, menyusuri lautan pasir, lalu santai di Kota Batu.',['Petualangan'],'',['Perjalanan Cirebon ke Malang','Wisata Kota Batu, istirahat lebih awal','Matahari terbit Penanjakan, Kawah Bromo, Pasir Berbisik','Oleh-oleh Malang, perjalanan pulang'],INAP+', jip Bromo'],
+ ['Ciwidey & Kawah Putih','pinisi','2 hari 1 malam',1090000,'Kawah berwarna pucat, danau, dan kebun teh sejauh mata memandang.',['Santai'],'',['Cirebon ke Ciwidey, Kawah Putih','Situ Patenggang, kebun teh Rancabali, perjalanan pulang'],INAP],
+ ['Pantai Pangandaran','pantai','3 hari 2 malam',1250000,'Main air di pantai barat, makan ikan bakar, dan menyusuri Green Canyon.',['Santai','Petualangan'],'',['Cirebon ke Pangandaran, sore di pantai barat','Green Canyon dan Pantai Batu Karas','Pasar ikan, oleh-oleh, perjalanan pulang'],INAP],
+ ['Liburan Bali','bali','5 hari 4 malam',2650000,'Pura di tepi danau, sawah Ubud, dan senja Tanah Lot dalam satu perjalanan.',['Santai','Budaya'],'',['Perjalanan darat Cirebon menuju Bali','Tiba di Bali, Tanah Lot saat senja','Ulun Danu Beratan dan Ubud','Pantai Kuta dan pusat oleh-oleh','Perjalanan kembali ke Cirebon'],INAP+', penyeberangan'],
+ ['Ziarah Cirebon, Panjalu, Pamijahan','walisongo','2 hari 1 malam',550000,'Tiga tujuan ziarah di Jawa Barat dalam satu akhir pekan.',['Ziarah','Rombongan'],'',['Makam Sunan Gunung Jati, lanjut ke Situ Lengkong Panjalu','Makam Syekh Abdul Muhyi di Pamijahan, perjalanan pulang'],ROM+', penginapan'],
+ ['Ziarah Wali Songo','ziarah','5 hari 4 malam',1450000,'Napak tilas sembilan wali, dari Cirebon sampai Surabaya.',['Ziarah','Rombongan'],'',['Sunan Gunung Jati di Cirebon, perjalanan ke Demak','Sunan Kalijaga, Sunan Kudus, Sunan Muria','Sunan Bonang di Tuban, Sunan Drajat di Lamongan','Maulana Malik Ibrahim dan Sunan Giri di Gresik, Sunan Ampel di Surabaya','Perjalanan kembali ke Cirebon'],ROM+', penginapan'],
+ ['Study Tour Yogyakarta','studytour','3 hari 2 malam',1100000,'Belajar sejarah langsung di tempatnya, dengan jadwal yang ramah untuk guru dan siswa.',['Rombongan','Budaya'],'Untuk sekolah',['Berangkat dari sekolah, Museum Benteng Vredeburg, Malioboro','Candi Borobudur dan Taman Pintar','Candi Prambanan, perjalanan pulang'],ROM+', penginapan, makan'],
+ ['Gathering Kantor di Lembang','kompak','2 hari 1 malam',1150000,'Permainan tim di siang hari, makan bersama di malam hari, pulang lebih kompak.',['Rombongan'],'Untuk kantor',['Berangkat dari kantor, permainan tim, makan malam bersama','Acara bebas, oleh-oleh Bandung, perjalanan pulang'],ROM+', penginapan, makan, permainan tim'],
+ ['Snorkeling 3 Gili','perahu','1 hari',450000,'Naik kapal, melihat terumbu karang, lalu makan siang di tepi pantai.',['Santai'],'',['Gili Trawangan, Gili Meno, dan Gili Air'],'Kapal, alat snorkel, makan siang'],
+ ['Lombok Selatan & Mandalika','aan','1 hari',375000,'Kampung adat Sasak, pantai pasir putih, dan senja dari atas bukit.',['Budaya','Santai'],'',['Desa Sade, Kuta Mandalika, Tanjung Aan, Bukit Merese'],TUR],
+ ['Air Terjun & Tetebatu','airterjun','1 hari',400000,'Jalan kaki melewati sawah menuju air terjun yang turun di sela pepohonan.',['Petualangan'],'',['Air Terjun Benang Kelambu, lalu sawah Tetebatu'],TUR],
+ ['Lombok Explore','gili','3 hari 2 malam',1850000,'Budaya, pantai, dan pulau kecil untuk Anda yang baru pertama ke Lombok.',['Santai','Budaya'],'',['Tiba di Lombok, Desa Sade dan Mandalika','Tur Gili Trawangan','Oleh-oleh dan antar ke bandara'],'Hotel, mobil + driver, tur Gili'],
+ ['Honeymoon Lombok','senja','4 hari 3 malam',4900000,'Perjalanan berdua yang pelan: resor, pantai, dan makan malam saat matahari turun.',['Santai'],'',['Tiba di Lombok, istirahat di Senggigi','Menyeberang ke Gili Trawangan','Waktu bebas, makan malam romantis','Sarapan dan antar ke bandara'],'Resor, mobil + driver, kapal, makan malam romantis'],
+ ['Trekking Rinjani via Sembalun','rinjani','3 hari 2 malam',2400000,'Untuk yang siap berjalan jauh demi pemandangan Segara Anak.',['Petualangan'],'',['Sembalun menuju Plawangan','Menuju puncak saat dini hari, turun ke Segara Anak','Perjalanan turun dan pulang'],'Guide, porter, tenda, makan']];
 // Kendaraan: jenis, nama, foto, keterangan, harga per hari, harga + driver, label
 const V=[
  ['mobil','Toyota Avanza','avanza','7 kursi, MPV',450000,900000,'Favorit'],
@@ -267,37 +136,53 @@ const V=[
  ['motor','Honda PCX','pcx','Matic, nyaman jarak jauh',180000],
  ['motor','Honda ADV','adv','Matic, kuat di tanjakan',200000]];
 const ANTAR=50000;
+// Tambahan per hari untuk mobil + driver (harga dasar: 12 jam dalam kota)
+const SEHARIAN=200000, LUARKOTA=100000;
+// Rincian biaya: [termasuk], [tidak termasuk]
+const RINCI={
+ lepas:[['Mobil bersih dan siap pakai','Pemakaian 24 jam untuk tiap hari sewa'],['BBM, tol, dan parkir','Antar atau jemput unit','Denda tilang selama masa sewa']],
+ driver:[['Mobil dan driver','Pemakaian sesuai durasi yang dipilih'],['BBM, tol, dan parkir','Penginapan driver jika menginap','Tiket masuk tempat wisata']],
+ motor:[['Motor bersih dan siap pakai','Helm','Pemakaian 24 jam untuk tiap hari sewa'],['BBM dan parkir','Antar atau jemput unit','Denda tilang selama masa sewa']]};
 // ===================================
 const $=s=>document.querySelector(s),ic=n=>`<svg aria-hidden="true"><use href="#${n}"/></svg>`,rp=n=>'Rp '+n.toLocaleString('id-ID');
-const SV={lepas:['Rental Mobil Lepas Kunci','Lepas kunci','Syarat: KTP dan SIM A yang masih berlaku.'],driver:['Rental Mobil + Driver','Mobil + driver','Harga per hari sudah termasuk driver.'],motor:['Rental Motor','Motor','Syarat: KTP dan SIM C yang masih berlaku.']};
+const SV={lepas:['Rental Mobil Lepas Kunci','Lepas kunci','Syarat: KTP dan SIM A yang masih berlaku.'],driver:['Rental Mobil + Driver','Mobil + driver','Harga dasar untuk pemakaian 12 jam di dalam kota.'],motor:['Rental Motor','Motor','Syarat: KTP dan SIM C yang masih berlaku.']};
 const list=s=>V.filter(v=>s=='motor'?v[0]=='motor':v[0]=='mobil'&&(s!='driver'||v[5])),cost=(v,s)=>s=='driver'?v[5]:v[4],min=s=>rp(Math.min(...list(s).map(v=>cost(v,s))));
 const layanan=['Paket Wisata',SV.lepas[0],SV.driver[0],SV.motor[0],'Antar Jemput Bandara'];
-const D=[['Lembang','tangkuban',['Tangkuban Parahu','Orchid Forest Cikole','Pusat oleh-oleh Bandung']],['Ciwidey','pinisi',['Situ Patenggang','Kebun teh Rancabali','Kawah Putih']],['Dieng','dieng',['Telaga Warna','Kawah Sikidang','Candi Arjuna']],['Yogyakarta','borobudur',['Candi Borobudur','Candi Prambanan','Malioboro']],['Bromo','bromo',['Matahari terbit Penanjakan','Kawah Bromo','Pasir Berbisik']],['Bali','bali',['Ulun Danu Beratan','Tanah Lot','Nusa Penida']],['Lombok','merese',['Bukit Merese','Desa Sade','Gili Trawangan']]];
+const D=[['Lembang','tangkuban',['Tangkuban Parahu','Orchid Forest Cikole','Pusat oleh-oleh Bandung'],'Pelarian akhir pekan yang dekat: udara dingin, aroma pinus, dan jagung bakar di pinggir jalan.'],['Ciwidey','pinisi',['Situ Patenggang','Kebun teh Rancabali','Kawah Putih'],'Sisi selatan Bandung yang lebih tenang, dengan kebun teh dan danau berkabut.'],['Dieng','dieng',['Telaga Warna','Kawah Sikidang','Candi Arjuna'],'Negeri di atas awan dengan telaga berwarna, kawah aktif, dan candi tua.'],['Yogyakarta','borobudur',['Candi Borobudur','Candi Prambanan','Malioboro'],'Selalu ada alasan untuk kembali: candi, keraton, kopi, dan jalan malam di Malioboro.'],['Bromo','bromo',['Matahari terbit Penanjakan','Kawah Bromo','Pasir Berbisik'],'Dingin, berpasir, dan sepadan begitu matahari muncul di balik kaldera.'],['Bali','bali',['Ulun Danu Beratan','Tanah Lot','Nusa Penida'],'Pantai, pura, dan sawah berundak. Mudah dinikmati berdua maupun ramai-ramai.'],['Lombok','merese',['Bukit Merese','Desa Sade','Gili Trawangan'],'Pantai yang lebih lengang, bukit hijau, dan pulau-pulau kecil tanpa kendaraan bermotor.']];
 let fr='M20 20C90 60 190 130 268 262C180 140 90 76 16 28Z';
 for(let i=1;i<17;i++){const t=i/17,x=20+t*235,y=20+t*t*150+t*70,l=112*Math.sin(Math.PI*(.18+t*.74));for(const a of[.05,1.72]){const g=a+t*.35,X=x+l*Math.cos(g),Y=y+l*Math.sin(g),n=g+1.57,k=7;fr+=`M${x} ${y}Q${x+l*.45*Math.cos(g)+k*Math.cos(n)} ${y+l*.45*Math.sin(g)+k*Math.sin(n)} ${X} ${Y+9}Q${x+l*.45*Math.cos(g)-k*Math.cos(n)} ${y+l*.45*Math.sin(g)-k*Math.sin(n)} ${x} ${y}Z`}}
 $('#fr').setAttribute('d',fr);
-$('#serv').innerHTML=[['#paket','mt','Tur harian sampai paket menginap.','Mulai '+rp(Math.min(...P.map(p=>p[3])))],['#rental','ky','Setir sendiri, bebas atur rute.','Mulai '+min('lepas'),'lepas'],['#rental','wh','Duduk santai, driver yang mengantar.','Mulai '+min('driver'),'driver'],['#rental','mo','Matic untuk keliling jarak dekat.','Mulai '+min('motor'),'motor'],['#kontak','pl','Dijemput sesuai jadwal penerbangan.','Hubungi kami']].map((s,i)=>`<a href="${s[0]}"${s[4]?` data-r="${s[4]}"`:''}>${ic(s[1])}<h3>${layanan[i]}</h3><p>${s[2]}</p><b>${s[3]}</b></a>`).join('');
+$('#serv').innerHTML=[['#paket','mt','Dari city tour sehari sampai liburan ke luar pulau.','Mulai '+rp(Math.min(...P.map(p=>p[3])))],['#rental','ky','Pegang kemudi sendiri, berhenti di mana pun Anda mau.','Mulai '+min('lepas'),'lepas'],['#rental','wh','Nikmati jalannya, biar driver yang hafal rute.','Mulai '+min('driver'),'driver'],['#rental','mo','Lincah di jalan kota, gampang cari parkir.','Mulai '+min('motor'),'motor'],['#bandara','pl','Mendarat, ambil koper, langsung berangkat.','Hubungi kami']].map((s,i)=>`<a href="${s[0]}"${s[4]?` data-r="${s[4]}"`:''}>${ic(s[1])}<h3>${layanan[i]}</h3><p>${s[2]}</p><b>${s[3]}</b></a>`).join('');
 $('#dest').innerHTML=D.map((d,i)=>`<article class="shade"><img class="cov" src="img/${d[1]}.jpg" alt=""><button class="lv" data-l="${d[0]}" aria-pressed="false" aria-label="Simpan ${d[0]}">${ic('hr')}</button><button class="card" data-d="${i}"><h3>${ic('mp')}${d[0]}</h3><small>${d[2].join(', ')}</small><span class="go">${ic('ar')}</span></button></article>`).join('')+`<button class="own" data-m="Paket custom">${ic('mp')}<h3>Tujuan lain</h3><small>Sebutkan tempatnya, kami bantu susun rutenya</small></button>`;
 $('#style').innerHTML=[['Petualangan','pendaki','mt','Gunung, air terjun, dan jalur trekking.'],['Santai','pantai','su','Pantai, pulau kecil, dan matahari terbenam.'],['Budaya','sade','tp','Kampung adat dan tradisi setempat.']].map(s=>`<article><span class="ring">${ic(s[2])}</span><div class="shade"><img class="cov" src="img/${s[1]}.jpg" alt=""><h3 style="font-size:26px">${s[0]}</h3><p>${s[3]}</p><button class="btn" data-c="${s[0]}">Pilih ${s[0].toLowerCase()}${ic('ar')}</button></div></article>`).join('');
-const pak=c=>{$('#ptabs').innerHTML=['Semua','Petualangan','Santai','Budaya'].map(x=>`<button data-c="${x}" data-stay="1" aria-pressed="${x==c}">${x}</button>`).join('');
- $('#pk').innerHTML=P.filter(p=>c=='Semua'||p[5].includes(c)).map(p=>`<article><div class="im"><img src="img/${p[1]}.jpg" alt="">${p[6]?`<em>${p[6]}</em>`:''}</div><div class="in"><h3>${p[0]}</h3><span>${ic('tm')}${p[2]}</span><p>${p[4]}</p><div class="pr"><div>Mulai<b>${rp(p[3])}</b>per orang</div><button class="btn" data-m="Paket: ${p[0]}">Pesan</button></div></div></article>`).join('')};
+const JENIS={Semua:'Mulai dari jalan-jalan sehari di Cirebon sampai liburan menginap ke luar pulau.',Santai:'Jadwal longgar, banyak waktu untuk duduk, berfoto, dan makan enak.',Petualangan:'Bangun pagi, sedikit berkeringat, dan pulang membawa cerita.',Budaya:'Candi, keraton, kampung adat, dan cerita di baliknya.',Ziarah:'Perjalanan ziarah untuk keluarga, majelis taklim, dan rombongan masjid.',Rombongan:'Untuk sekolah, kantor, dan komunitas. Harga akhir mengikuti jumlah peserta.'};
+const pak=(c,all)=>{const L=P.filter(p=>c=='Semua'||p[5].includes(c)),n=all?L.length:6;
+ $('#ptabs').innerHTML=Object.keys(JENIS).map(x=>`<button data-c="${x}" data-stay="1" aria-pressed="${x==c}">${x}</button>`).join('');$('#pinfo').textContent=JENIS[c];
+ $('#pk').innerHTML=L.slice(0,n).map(p=>`<article><div class="im"><img src="img/${p[1]}.jpg" alt="" loading="lazy">${p[6]?`<em>${p[6]}</em>`:''}</div><div class="in"><h3>${p[0]}</h3><span>${ic('tm')}${p[2]}</span><p>${p[4]}</p><div class="pr"><div>Mulai<b>${rp(p[3])}</b>per orang</div><button class="btn" data-p="${P.indexOf(p)}" aria-label="Lihat rencana ${p[0]}">Lihat rencana</button></div></div></article>`).join('');
+ $('#pmore').innerHTML=L.length>n?`<button class="btn d" data-all="${c}">Tampilkan ${L.length-n} paket lainnya${ic('dn')}</button>`:''};
 pak('Semua');
 const fav=new Set(),label=()=>$('#sv').innerHTML=(fav.size?`Minta penawaran ${fav.size} destinasi tersimpan`:'Tanya semua destinasi')+ic('ar');label();
 let sv='lepas';
 const hari=()=>Math.max(1,Math.min(30,Math.floor(+$('#c-d').value)||1));
-const calc=()=>{const v=V[$('#c-v').value],n=hari(),a=$('#c-air').checked,h=cost(v,sv),t=h*n+(a?ANTAR:0);
- $('#c-total').textContent=rp(t);$('#c-break').textContent=`${v[1]}, ${rp(h)} x ${n} hari${a?' + antar jemput '+rp(ANTAR):''}`;
- document.querySelectorAll('#fleet button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==$('#c-v').value));return[v,n,a,t]};
+const calc=()=>{const v=V[$('#c-v').value],n=hari(),a=$('#c-air').checked,dr=sv=='driver',sh=dr&&$('#c-dur').value=='18',lk=dr&&$('#c-area').value=='luar',h=cost(v,sv)+(sh?SEHARIAN:0)+(lk?LUARKOTA:0),t=h*n+(a?ANTAR:0);
+ $('#c-total').textContent=rp(t);$('#c-break').textContent=`${v[1]}, ${dr?`${sh?'seharian':'12 jam'} ${lk?'luar':'dalam'} kota, `:''}${rp(h)} x ${n} hari${a?' + antar jemput '+rp(ANTAR):''}`;
+ document.querySelectorAll('#fleet button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==$('#c-v').value));return[v,n,a,t,dr?`${sh?'Seharian (18 jam)':'12 jam'}, ${lk?'luar':'dalam'} kota`:'']};
 const rent=s=>{const o=$('#c-v').value;sv=s;const L=list(s);
  $('#rtabs').innerHTML=Object.keys(SV).map(k=>`<button data-r="${k}" aria-pressed="${k==s}">${SV[k][1]}</button>`).join('');
- $('#fleet').className=L.length>4?'tri':'';$('#fleet').innerHTML=L.map(v=>`<button data-v="${V.indexOf(v)}" aria-pressed="false">${v[6]?`<em>${v[6]}</em>`:''}<img src="img/${v[2]}.jpg" alt=""><h3>${v[1]}</h3><i>${v[3]}</i><b>${rp(cost(v,s))} <small>/hari</small></b></button>`).join('');
+ $('#fleet').className=L.length>4?'tri':'';$('#fleet').innerHTML=L.map(v=>`<button data-v="${V.indexOf(v)}" aria-pressed="false">${v[6]?`<em>${v[6]}</em>`:''}<img src="img/${v[2]}.jpg" alt=""><h3>${v[1]}</h3><i>${v[3]}</i><b>${rp(cost(v,s))} <small>/${s=='driver'?'12 jam':'hari'}</small></b></button>`).join('');
  $('#c-v').innerHTML=L.map(v=>`<option value="${V.indexOf(v)}">${v[1]}</option>`).join('');if(L.includes(V[o]))$('#c-v').value=o;
- $('#c-info').textContent=SV[s][2];calc()};
+ $('#c-info').textContent=SV[s][2];$('#opsi').hidden=s!='driver';
+ $('#inc').innerHTML=[['Sudah termasuk','ck'],['Belum termasuk','no']].map((h,i)=>`<div><h3>${h[0]}</h3><ul>${RINCI[s][i].map(t=>`<li>${ic(h[1])}${t}</li>`).join('')}</ul></div>`).join('');calc()};
 rent('lepas');$('#fr2').addEventListener('input',calc);
 $('#fd').innerHTML=D.map(x=>`<a href="#destinasi">${x[0]}</a>`).join('');
 $('#ok').innerHTML=['Rute bisa disesuaikan','Mobil dan motor siap pakai','Dengan atau tanpa driver','Antar jemput bandara'].map(t=>`<li>${ic('ck')}${t}</li>`).join('');
+$('#grp').innerHTML=[['keluarga','Liburan keluarga','Ada anak kecil atau orang tua? Kami atur jarak tempuh, waktu istirahat, dan tempat makan supaya semua ikut menikmati.',['Jadwal tidak padat','Mobil 7 kursi dengan driver'],'Bandung & Lembang'],['studytour','Study tour sekolah','Belajar jadi lebih mudah diingat saat siswa melihat tempatnya langsung. Rutenya bisa mengikuti tema dari sekolah.',['Pendamping rombongan','Proposal untuk sekolah'],'Study Tour Yogyakarta'],['kompak','Gathering kantor','Keluar sebentar dari ruang rapat. Pilih acara santai, permainan tim, atau gabungan keduanya.',['Susunan acara fleksibel','Penawaran resmi perusahaan'],'Gathering Kantor di Lembang'],['walisongo','Ziarah majelis taklim','Perjalanan yang khusyuk dengan jeda waktu salat dan jarak jalan kaki yang ramah untuk jemaah sepuh.',['Jeda di setiap waktu salat','Rute Cirebon sampai Wali Songo'],'Ziarah Wali Songo']].map(g=>`<article><img src="img/${g[0]}.jpg" alt="" loading="lazy"><div><h3>${g[1]}</h3><p>${g[2]}</p><ul>${g[3].map(t=>`<li>${ic('ck')}${t}</li>`).join('')}</ul><button class="lk" data-p="${P.findIndex(p=>p[0]==g[4])}">Lihat contoh paket${ic('ar')}</button></div></article>`).join('');
+const dl=(i,a)=>$(i).innerHTML=a.map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('');
+dl('#lok',[['Keraton Kasepuhan','Keraton tertua di Cirebon, dengan kereta Singa Barong yang memadukan tiga budaya.'],['Gua Sunyaragi','Bekas taman air kesultanan dari susunan batu karang. Paling enak difoto sore hari.'],['Kampung Batik Trusmi','Lihat proses mencanting, lalu bawa pulang motif Mega Mendung.'],['Empal gentong dan nasi jamblang','Belum sah ke Cirebon kalau belum mencoba keduanya.']]);
+dl('#musim',[['Dieng','Juni sampai Agustus, saat embun es kadang muncul'],['Bromo','April sampai Oktober, langit lebih sering cerah'],['Bali dan Lombok','April sampai Oktober, laut lebih tenang'],['Trekking Rinjani','April sampai November, jalur tutup saat musim hujan'],['Bandung','Hari kerja, jalanan jauh lebih lancar']]);
+$('#airok').innerHTML=['Jam jemput mengikuti penerbangan','Bantuan membawa koper','Bandara Kertajati dan sekitarnya','Lanjut ke hotel atau tempat wisata'].map(t=>`<li>${ic('ck')}${t}</li>`).join('');
 $('#steps').innerHTML=[['mt','Pilih paket atau kendaraan','Lihat pilihan di atas, atau minta rute sendiri.'],['ch','Chat lewat WhatsApp','Admin mengonfirmasi jadwal, ketersediaan, dan harga akhir.'],['wl','Bayar DP 30%','Jadwal Anda dikunci setelah DP diterima.'],['pl','Berangkat','Driver atau kendaraan siap di titik jemput Anda.']].map(s=>`<li>${ic(s[0])}<h3>${s[1]}</h3><p>${s[2]}</p></li>`).join('');
-$('#faq').innerHTML=[['Apa syarat sewa mobil atau motor?','KTP dan SIM yang masih berlaku sesuai jenis kendaraan: SIM A untuk mobil, SIM C untuk motor.'],['Berapa DP yang harus dibayar?','DP 30% untuk mengunci jadwal. Sisanya dilunasi saat perjalanan dimulai, tunai atau transfer.'],['Apakah bisa dijemput di bandara?','Bisa. Kirim nomor dan jam penerbangan, driver atau kendaraan sewa menyesuaikan jadwal kedatangan Anda.'],['Apakah bisa membuat paket sendiri?','Bisa. Ceritakan tanggal, jumlah orang, dan tempat yang ingin dikunjungi. Kami susunkan rute dan harganya.'],['Bagaimana jika cuaca buruk?','Jadwal bisa dipindah ke hari lain atau tujuannya diganti sesuai kesepakatan.']].map((f,i)=>`<details name="f"${i?'':' open'}><summary>${f[0]}${ic('dn')}</summary><p>${f[1]}</p></details>`).join('');
+$('#faq').innerHTML=[['Apa syarat sewa mobil atau motor?','KTP dan SIM yang masih berlaku sesuai jenis kendaraan: SIM A untuk mobil, SIM C untuk motor. Rinciannya ada di halaman <a href="syarat.html">syarat sewa</a>.'],['Bagaimana jika terlambat mengembalikan?','Kelebihan waktu dikenakan 10% dari harga sewa harian untuk setiap jam. Kabari admin lebih awal jika ingin memperpanjang.'],['Berapa DP yang harus dibayar?','DP 30% untuk mengunci jadwal. Sisanya dilunasi saat perjalanan dimulai, tunai atau transfer.'],['Apakah bisa dijemput di bandara?','Bisa. Kirim nomor dan jam penerbangan, driver atau kendaraan sewa menyesuaikan jadwal kedatangan Anda.'],['Apakah bisa membuat paket sendiri?','Bisa. Ceritakan tanggal, jumlah orang, dan tempat yang ingin dikunjungi. Kami susunkan rute dan harganya.'],['Berapa peserta minimal untuk rombongan?','Paket rombongan dan ziarah dihitung mulai 20 orang. Kurang dari itu tetap bisa, harganya kami hitung ulang sesuai kendaraan yang dipakai.'],['Bagaimana jika cuaca buruk?','Jadwal bisa dipindah ke hari lain atau tujuannya diganti sesuai kesepakatan.']].map((f,i)=>`<details name="f"${i?'':' open'}><summary>${f[0]}${ic('dn')}</summary><p>${f[1]}</p></details>`).join('');
 $('#q-layanan').innerHTML=layanan.map(s=>`<option>${s}</option>`).join('');
 $('#k-minat').innerHTML=[...layanan.slice(1),...P.map(p=>'Paket: '+p[0]),...D.map(d=>'Wisata '+d[0]),'Paket custom'].map(s=>`<option>${s}</option>`).join('');$('#k-minat').value='Paket custom';
 if(WA)$('#wa').textContent='+'+WA;
@@ -306,16 +191,18 @@ const send=t=>{d.innerHTML=`${close}<div class="in"><h2 id="dt" style="font-size
 const on=(f,g)=>$(f).onsubmit=e=>{e.preventDefault();send(halo+g())},v=i=>$(i).value.trim();
 on('#fq',()=>`saya ingin meminta penawaran.\nNama: ${v('#q-nama')}\nLayanan: ${v('#q-layanan')}\nTanggal: ${tgl(v('#q-tgl'))}`);
 on('#fb',()=>`saya ingin konsultasi rencana perjalanan: ${v('#b-tujuan')}`);
-on('#fr2',()=>{const[c,n,a,t]=calc();return`saya ingin sewa kendaraan.\nLayanan: ${SV[sv][0]}\nUnit: ${c[1]}\nMulai: ${tgl(v('#c-t'))}, ${n} hari${a?'\nAntar jemput di bandara: ya':''}\nEstimasi: ${rp(t)}\nApakah tersedia?`});
+on('#fr2',()=>{const[c,n,a,t,o]=calc();return`saya ingin sewa kendaraan.\nLayanan: ${SV[sv][0]}\nUnit: ${c[1]}${o?'\nPemakaian: '+o:''}\nMulai: ${tgl(v('#c-t'))}, ${n} hari${a?'\nAntar jemput di bandara: ya':''}\nEstimasi: ${rp(t)}\nApakah tersedia?`});
 on('#fk',()=>`saya ingin memesan.\nNama: ${v('#k-nama')}\nMinat: ${v('#k-minat')}\nTanggal: ${tgl(v('#k-tgl'))}\nPeserta: ${v('#k-org')} orang${fav.size?'\nDestinasi disukai: '+[...fav].join(', '):''}${v('#k-cat')?'\nCatatan: '+v('#k-cat'):''}`);
 const nav=o=>{$('#nv').classList.toggle('show',o);$('#mb').setAttribute('aria-expanded',o)};
 $('#mb').onclick=()=>nav(!$('#nv').classList.contains('show'));
-document.addEventListener('click',e=>{if(e.target==d)return d.close();const b=e.target.closest('[data-c],[data-r],[data-v],[data-d],[data-m],[data-l],#x,#nv a');if(!b)return;const s=b.dataset;
+document.addEventListener('click',e=>{if(e.target==d)return d.close();const b=e.target.closest('[data-c],[data-r],[data-v],[data-d],[data-p],[data-all],[data-m],[data-l],#x,#nv a');if(!b)return;const s=b.dataset;
  if(b.id=='x')d.close();
  else if(s.c){pak(s.c);if(s.stay)$(`#ptabs [data-c=${s.c}]`).focus();else $('#paket').scrollIntoView()}
  else if(s.r){rent(s.r);if(b.closest('#rtabs'))$(`#rtabs [data-r=${s.r}]`).focus()}
  else if(s.v){$('#c-v').value=s.v;calc();if(innerWidth<=1120)$('#fr2').scrollIntoView()}
- else if(s.d){const x=D[s.d];d.innerHTML=`<img src="img/${x[1]}.jpg" alt="">${close}<div class="in"><h2 id="dt">${x[0]}</h2><p>Tempat yang bisa dikunjungi:</p><ul>${x[2].map(t=>`<li>${t}</li>`).join('')}</ul><p>Durasi dan harga menyesuaikan jumlah peserta.</p><button class="btn" data-m="Wisata ${x[0]}">Minta penawaran${ic('ar')}</button></div>`;d.showModal()}
+ else if(s.all){const n=$('#pk').children.length;pak(s.all,1);$(`#pk article:nth-child(${n+1}) .btn`).focus()}
+ else if(s.p){const x=P[s.p];d.innerHTML=`<img src="img/${x[1]}.jpg" alt="">${close}<div class="in"><h2 id="dt">${x[0]}</h2><p>${x[4]}</p><p><b>${x[2]}, mulai ${rp(x[3])} per orang</b></p><h3>Rencana perjalanan</h3><ol class="day">${x[7].map((t,i)=>`<li>${x[7].length>1?`<b>Hari ${i+1}</b>`:''}${t}</li>`).join('')}</ol><h3>Sudah termasuk</h3><p>${x[8]}</p><button class="btn" data-m="Paket: ${x[0]}">Pesan paket ini${ic('ar')}</button></div>`;d.showModal();d.scrollTop=0}
+ else if(s.d){const x=D[s.d];d.innerHTML=`<img src="img/${x[1]}.jpg" alt="">${close}<div class="in"><h2 id="dt">${x[0]}</h2><p>${x[3]}</p><h3>Tempat yang bisa dikunjungi</h3><ul>${x[2].map(t=>`<li>${t}</li>`).join('')}</ul><p>Durasi dan harga menyesuaikan jumlah peserta.</p><button class="btn" data-m="Wisata ${x[0]}">Minta penawaran${ic('ar')}</button></div>`;d.showModal()}
  else if(s.l){const o=!fav.has(s.l);o?fav.add(s.l):fav.delete(s.l);b.setAttribute('aria-pressed',o);label()}
  else if(s.m){if(d.open)d.close();$('#k-minat').value=s.m;$('#fk').scrollIntoView();$('#k-nama').focus({preventScroll:true})}
  else nav(false)});
