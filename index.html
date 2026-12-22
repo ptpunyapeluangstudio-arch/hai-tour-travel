@@ -34,17 +34,19 @@ section{padding-block:clamp(56px,7vw,96px)}
 .shade:hover>.cov{transform:scale(1.05)}
 
 .demo{background:var(--gold);color:var(--navy);text-align:center;font-size:14px;font-weight:600;padding:7px 16px}
-header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+header{position:sticky;top:0;z-index:20;margin-bottom:-80px;background:linear-gradient(#0a1a2fd9,#0a1a2f73);color:#fff;transition:background .3s}header.solid{background:var(--navy);box-shadow:0 6px 24px #0a1a2f40}
 header .w{display:flex;align-items:center;gap:22px;height:80px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:700 21px/1.1 "Source Serif 4",serif;margin-right:auto}
 .brand img{width:78px}.brand small{display:block;font:500 13px/1.4 "Plus Jakarta Sans",sans-serif;color:var(--pale)}
 nav{display:flex}nav a{padding:12px 13px;text-decoration:none;font-size:15px;font-weight:500;border-bottom:2px solid #0000}nav a:hover,nav a.on{color:var(--gold);border-color:var(--gold)}
 #mb{display:none;width:46px;height:46px;border:1px solid #ffffff40;border-radius:50%;background:none;color:#fff;place-items:center;cursor:pointer}
 
-.hero{position:relative;isolation:isolate;color:#fff;padding:clamp(64px,8vw,120px) 0 150px;overflow:hidden}
+.hero{position:relative;isolation:isolate;color:#fff;padding:calc(80px + clamp(48px,7vw,100px)) 0 160px;overflow:hidden}
 .hero .cov{object-position:60% 50%}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0a1a2feb,#0a1a2f9e 38%,#0a1a2f00 72%),linear-gradient(0deg,#0a1a2fb3,#0a1a2f00 34%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#062347f0,#07305cb8 30%,#07305c00 62%),linear-gradient(0deg,#0a1a2fa6,#0a1a2f00 26%)}
 .hero .w{position:relative;display:grid;gap:24px;justify-items:start}
+.kick{display:flex;align-items:center;gap:14px;color:var(--pale);font-weight:600;font-size:16px}.kick i{width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.lin{display:flex;justify-content:center;align-items:center;gap:16px;color:var(--gold);font-weight:600;font-size:15px;margin-bottom:10px}.lin::before,.lin::after{content:"";width:48px;height:1.5px;background:currentColor}.sand .lin,.white .lin,#paket .lin{color:var(--deep)}.navy .head .lin{color:var(--gold)}.head p.lin{margin-top:0}
 .hero .sc{font-size:1.22em;line-height:1.08;margin:.02em 0 .08em}
 .hero p{font-size:18px;max-width:44ch}
 .row{display:flex;flex-wrap:wrap;gap:14px}
@@ -62,9 +64,11 @@ input:not([type=checkbox]),select,textarea{width:100%;min-height:50px;padding:10
 .leaf{position:relative;isolation:isolate;overflow:hidden}
 .leaf>svg{position:absolute;z-index:-1;top:-40px;width:clamp(170px,24vw,330px);height:auto;stroke:none;fill:#1f3f6b}
 .leaf>svg:first-child{left:-50px}.leaf>svg:nth-child(2){right:-50px;transform:scaleX(-1)}
-.sand.leaf>svg{fill:#d9b768;opacity:.6}.navy.leaf>svg{opacity:.55}
+.pm{position:absolute;z-index:-1;top:-14px;left:-14px;width:clamp(120px,21vw,300px)}.pm.r{left:auto;right:-14px;transform:scaleX(-1)}.navy.leaf>svg{opacity:.55}
 .dest{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.dest button{display:grid;align-content:end;gap:5px;min-height:330px;padding:18px;border:1px solid #e5b04a99;border-radius:var(--r);background:none;text-align:left;cursor:pointer}
+.dest article{border-radius:var(--r);display:grid}.lv{position:absolute;z-index:2;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:#0a1a2f66;color:#fff;display:grid;place-items:center;cursor:pointer}.lv[aria-pressed=true]{color:var(--gold)}.lv[aria-pressed=true] svg{fill:currentColor}.lv svg{width:24px;height:24px}
+.sv{display:flex;justify-content:center;margin-top:30px}
+.dest .card,.dest .own{display:grid;align-content:end;gap:5px;min-height:330px;padding:18px;border:1px solid #e5b04a99;border-radius:var(--r);background:none;text-align:left;cursor:pointer}
 .dest h3{display:flex;align-items:center;gap:8px}.dest h3 svg{color:var(--gold)}
 .dest small{font-size:14px;padding-right:48px;line-height:1.45}
 .go{position:absolute;right:16px;bottom:16px;width:40px;height:40px;border-radius:50%;background:var(--btn);color:var(--navy);display:grid;place-items:center}
@@ -91,6 +95,7 @@ input:not([type=checkbox]),select,textarea{width:100%;min-height:50px;padding:10
 
 .band{padding-block:36px}.band::after{background:linear-gradient(90deg,#0a1a2f,#0a1a2fe0 55%,#0a1a2f66)}
 .band .w{display:grid;grid-template-columns:auto 1fr 1.25fr;gap:20px 40px;align-items:center}
+.pp{display:flex;align-items:center;gap:22px}.pp svg{width:84px;height:84px;stroke-width:1.6;color:var(--gold)}
 .band .sc{font-size:34px;line-height:1.2;padding-right:40px;border-right:1px solid var(--gold)}
 .band form{display:flex}.band input{border-radius:10px 0 0 10px!important;border:0!important}.band .btn{border-radius:0 10px 10px 0;white-space:nowrap}
 
@@ -124,7 +129,7 @@ summary::-webkit-details-marker{display:none}details[open] summary{background:va
 details[open] svg{transform:rotate(180deg)}details p{padding:16px 20px;color:var(--mute)}
 
 footer{background:var(--navy);color:#d5dcea;padding:60px 0 24px;border-top:3px solid var(--gold)}
-.ft{display:grid;grid-template-columns:240px 1fr 1fr 1.5fr;gap:40px}
+.ft{display:grid;grid-template-columns:220px .8fr .7fr 1.1fr 1.5fr;gap:34px}
 footer h3{color:var(--gold);margin-bottom:12px;font-size:19px}
 footer .ft a:not(.btn){display:block;padding:7px 0;text-decoration:none}footer .ft a:not(.btn):hover{color:var(--gold)}
 footer .logo{width:220px;border-radius:12px}.ft p{display:flex;gap:10px;margin-bottom:12px}.ft p svg{color:var(--gold);margin-top:3px}
@@ -150,10 +155,10 @@ dialog{border:0;border-radius:20px;padding:0;width:min(560px,calc(100% - 32px));
  .hero{padding-bottom:130px}.hero .sig{display:none}.hero::after{background:linear-gradient(0deg,#0a1a2fe6,#0a1a2f8c 60%,#0a1a2f73)}
  .quick,.pk,.two,.steps,.ft,ul.ok,.band .w{grid-template-columns:1fr}
  .serv{display:block}.serv a,.serv a:first-child{grid-template-columns:42px 1fr;text-align:left;justify-items:start;gap:2px 16px;border:0;border-bottom:1px solid var(--line);padding:16px 0}.serv svg{grid-row:span 3}
- .dest{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding-inline:20px;scroll-padding:20px}.dest button{flex:0 0 78%;scroll-snap-align:start}
+ .dest .card,.dest .own{width:100%}.dest{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding-inline:20px;scroll-padding:20px}.dest>*{flex:0 0 78%;scroll-snap-align:start}
  #fleet,#fleet.tri{grid-template-columns:1fr 1fr;gap:12px}#fleet button{padding:12px}#fleet img{height:96px;margin-top:22px}#fleet h3{font-size:17px}#fleet b{font-size:16px}
  .band .sc{border:0;padding:0}.band form{display:grid;gap:10px}.band input,.band .btn{border-radius:10px!important}
- .leaf>svg{opacity:.3!important}
+ .leaf>svg{opacity:.3!important}.pm{width:104px}.head h2 .sc{font-size:.94em}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
@@ -171,6 +176,8 @@ dialog{border:0;border-radius:20px;padding:0;width:min(560px,calc(100% - 32px));
 <symbol id="mt" viewBox="0 0 24 24"><path d="m2.500 19 7-12 4 7 2.500-4 5.500 9zM7.500 10.500l2 1.500 2-1.500"/></symbol>
 <symbol id="su" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600 7 7M17 17l1.400 1.400M5.600 18.400 7 17M17 7l1.400-1.400"/></symbol>
 <symbol id="tp" viewBox="0 0 24 24"><path d="M12 3v2M5 9c4 0 6-2 7-4 1 2 3 4 7 4zM7 9v4M17 9v4M3 14c2.500 0 3.500-.5 4-1h10c.5.500 1.500 1 4 1M6 14v6M18 14v6M10 20v-4h4v4M4 20h16"/></symbol>
+<symbol id="hr" viewBox="0 0 24 24"><path d="M12 20S4 15 4 9.300A4.300 4.300 0 0 1 12 7a4.300 4.300 0 0 1 8 2.300C20 15 12 20 12 20z"/></symbol>
+<symbol id="ps" viewBox="0 0 64 64"><path d="M14 12 40 5l12 44-26 7z"/><path d="M14 12 11 14v42l15 0"/><circle cx="33" cy="28" r="9"/><path d="M24.500 30.500 41.500 25.500M30.500 19.500c-3 6-1 13 5 17M35.500 19.500c5 4 5 12 0 17M29 46l12-3.200"/></symbol>
 <symbol id="mp" viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
 <symbol id="ch" viewBox="0 0 24 24"><path d="M4 20l1.500-4.500A8 8 0 1 1 8.500 18.500z"/></symbol>
 <symbol id="wl" viewBox="0 0 24 24"><path d="M4 7h15a1 1 0 0 1 1 1v11H5a1 1 0 0 1-1-1zM4 7l11-3v3M16 13h.5"/></symbol>
@@ -183,27 +190,28 @@ dialog{border:0;border-radius:20px;padding:0;width:min(560px,calc(100% - 32px));
 <button id="mb" aria-label="Buka menu" aria-expanded="false" aria-controls="nv"><svg><use href="#mn"/></svg></button></div></header>
 <main>
 <section class="hero" id="beranda"><img class="cov" src="img/atuh.jpg" alt="Pantai bertebing dengan laut biru kehijauan"><div class="w">
+<div class="kick">Wisata<i></i>Rental<i></i>Antar jemput bandara</div>
 <h1>Saatnya <span class="sc">Menjelajah</span> Indonesia</h1>
 <p>Paket wisata, rental mobil dan motor, sampai antar jemput bandara. Semua kebutuhan perjalanan Anda diurus satu tim dari Cirebon.</p>
 <div class="row"><a class="btn" href="#paket">Lihat paket wisata<svg><use href="#ar"/></svg></a><a class="btn o" href="#rental">Hitung sewa kendaraan</a></div>
-<p class="sig" aria-hidden="true">Tinggal berangkat,<br>sisanya kami urus</p></div></section>
+<p class="sig" aria-hidden="true">Tinggal berangkat,<br>sisanya kami urus<svg viewBox="0 0 220 22" style="display:block;width:210px;height:22px;stroke:var(--gold);stroke-width:3"><path d="M4 12C70 2 150 2 214 7M40 19c50-7 100-8 140-6"/></svg></p></div></section>
 <div class="w"><form class="quick" id="fq"><label for="q-nama">Nama<input id="q-nama" autocomplete="name" placeholder="Nama Anda" required></label>
 <label for="q-layanan">Saya butuh<select id="q-layanan"></select></label><label for="q-tgl">Tanggal<input id="q-tgl" type="date" required></label>
 <button class="btn">Minta penawaran<svg><use href="#ar"/></svg></button></form></div>
 
-<section class="white" id="layanan"><div class="w"><div class="head"><h2>Lima layanan, <span class="sc">satu perjalanan</span></h2></div><div class="serv" id="serv"></div></div></section>
+<section class="white" id="layanan"><div class="w"><div class="head"><p class="lin">Layanan kami</p><h2>Lima layanan, <span class="sc">satu perjalanan</span></h2></div><div class="serv" id="serv"></div></div></section>
 
-<section class="navy leaf" id="destinasi"><svg viewBox="0 0 300 300"><use href="#palm"/></svg><svg viewBox="0 0 300 300"><use href="#palm"/></svg><div class="w"><div class="head"><h2>Destinasi favorit Nusantara</h2><p>Dari kawah dan kebun teh di Jawa Barat sampai pantai Lombok. Klik destinasi untuk melihat tempat yang bisa dikunjungi.</p></div><div class="dest" id="dest"></div></div></section>
+<section class="navy leaf" id="destinasi"><svg viewBox="0 0 300 300"><use href="#palm"/></svg><svg viewBox="0 0 300 300"><use href="#palm"/></svg><div class="w"><div class="head"><p class="lin">Destinasi pilihan</p><h2>Pesona alam dan budaya Nusantara</h2><p>Dari kawah dan kebun teh di Jawa Barat sampai pantai Lombok. Klik destinasi untuk melihat tempat yang bisa dikunjungi.</p></div><div class="dest" id="dest"></div><div class="sv"><button class="btn o" data-m="Paket custom" id="sv"></button></div></div></section>
 
-<section class="sand leaf"><svg viewBox="0 0 300 300"><use href="#palm"/></svg><svg viewBox="0 0 300 300"><use href="#palm"/></svg><div class="w"><div class="head"><h2>Liburan seperti apa <span class="sc">yang Anda inginkan?</span></h2><p>Pilih suasananya, kami tunjukkan paket yang cocok.</p></div><div class="style" id="style"></div></div></section>
+<section class="sand leaf"><img class="pm" src="img/palem.svg" alt=""><img class="pm r" src="img/palem.svg" alt=""><div class="w"><div class="head"><p class="lin">Rencanakan liburan</p><h2>Liburan seperti apa <span class="sc">yang Anda inginkan?</span></h2><p>Pilih suasananya, kami tunjukkan paket yang cocok.</p></div><div class="style" id="style"></div></div></section>
 
-<section id="paket"><div class="w"><div class="head" style="margin-bottom:28px"><h2>Paket wisata Lombok</h2><p>Harga per orang, sudah termasuk transport selama tur, driver lokal, dan tiket masuk.</p></div>
+<section id="paket"><div class="w"><div class="head" style="margin-bottom:28px"><p class="lin">Paket wisata</p><h2>Jelajahi Lombok bersama kami</h2><p>Harga per orang, sudah termasuk transport selama tur, driver lokal, dan tiket masuk.</p></div>
 <div class="tabs" id="ptabs" role="group" aria-label="Jenis paket"></div><div class="pk" id="pk"></div><p class="note">Nama paket, harga, dan rute masih contoh. Perjalanan ke Lombok belum termasuk.</p></div></section>
 
-<section class="shade band"><img class="cov" src="img/kebunteh.jpg" alt=""><div class="w"><span class="sc">Punya tujuan<br>sendiri?</span><p>Sebutkan tempat yang ingin dikunjungi. Kami bantu susun rute dan kendaraannya.</p>
+<section class="shade band"><img class="cov" src="img/kebunteh.jpg" alt=""><div class="w"><div class="pp"><svg><use href="#ps"/></svg><span class="sc">Punya tujuan<br>sendiri?</span></div><p>Sebutkan tempat yang ingin dikunjungi. Kami bantu susun rute dan kendaraannya.</p>
 <form id="fb"><input id="b-tujuan" aria-label="Tujuan yang diinginkan" placeholder="Contoh: Dieng, 2 hari, 10 orang" required><button class="btn">Konsultasi<svg><use href="#ar"/></svg></button></form></div></section>
 
-<section class="sand" id="rental"><div class="w"><div class="head" style="margin-bottom:28px"><h2>Rental mobil dan motor</h2><p>Pilih layanan dan kendaraan, estimasi biayanya langsung terhitung.</p></div>
+<section class="sand" id="rental"><div class="w"><div class="head" style="margin-bottom:28px"><p class="lin">Armada kami</p><h2>Rental mobil dan motor</h2><p>Pilih layanan dan kendaraan, estimasi biayanya langsung terhitung.</p></div>
 <div class="tabs" id="rtabs" role="group" aria-label="Jenis rental"></div>
 <div class="rent"><div id="fleet"></div><form class="calc navy" id="fr2"><h3>Estimasi biaya sewa</h3>
 <label for="c-v">Kendaraan<select id="c-v"></select></label>
@@ -217,7 +225,7 @@ dialog{border:0;border-radius:20px;padding:0;width:min(560px,calc(100% - 32px));
 <div class="txt"><h2>Teman perjalanan Anda, dari rencana sampai pulang</h2><p>Kami adalah biro perjalanan wisata yang berkantor di Gegesik, Kabupaten Cirebon. Perjalanan keluarga, rombongan, maupun kantor bisa diurus sekaligus: tujuan wisata, kendaraan, driver, dan transfer bandara.</p>
 <ul class="ok" id="ok"></ul><a class="btn" href="#kontak">Hubungi kami<svg><use href="#ar"/></svg></a></div></div></section>
 
-<section class="navy"><div class="w"><div class="head"><h2>Pesan dalam empat langkah</h2></div><ol class="steps" id="steps"></ol></div></section>
+<section class="navy"><div class="w"><div class="head"><p class="lin">Cara pesan</p><h2>Pesan dalam empat langkah</h2></div><ol class="steps" id="steps"></ol></div></section>
 
 <section class="sand" id="kontak"><div class="w faq"><div><h2>Yang sering ditanyakan</h2><div id="faq"></div></div>
 <form id="fk"><h2 style="margin:0">Rencanakan <span class="sc">perjalanan Anda</span></h2>
@@ -229,6 +237,7 @@ dialog{border:0;border-radius:20px;padding:0;width:min(560px,calc(100% - 32px));
 </main>
 <footer><div class="w"><div class="ft"><img class="logo" src="img/logo.jpg" alt="Logo HAI MR B Tour & Travel, One Stop Tourism Service">
 <div><h3>Menu</h3><a href="#destinasi">Destinasi</a><a href="#paket">Paket wisata</a><a href="#rental">Rental kendaraan</a><a href="#tentang">Tentang kami</a></div>
+<div><h3>Destinasi</h3><span id="fd"></span></div>
 <div><h3>Legalitas</h3>PT Haji Abdullah Iman Cirebon (PT HAI Cirebon)<br><br>AHU, NPWP, NIB, KBLI: menyusul</div>
 <div><h3>Kontak</h3><p><svg><use href="#mp"/></svg><span>Jl. Blok V, Desa Gegesik Kidul, Kecamatan Gegesik, Kabupaten Cirebon 45164</span></p><p><svg><use href="#ch"/></svg><span id="wa">Nomor WhatsApp menyusul</span></p><a class="btn" style="margin-top:8px" href="#kontak">Pesan sekarang<svg><use href="#ar"/></svg></a></div></div>
 <p class="end">© 2026 HAI Tour &amp; Travel. Foto Taman Gua Sunyaragi: Pijri Paijar, <a href="https://commons.wikimedia.org/wiki/File:Taman_Gua_Sunyaragi_53.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, ukuran disesuaikan. Sebagian foto dari Unsplash.</p></div></footer>
@@ -268,11 +277,12 @@ let fr='M20 20C90 60 190 130 268 262C180 140 90 76 16 28Z';
 for(let i=1;i<17;i++){const t=i/17,x=20+t*235,y=20+t*t*150+t*70,l=112*Math.sin(Math.PI*(.18+t*.74));for(const a of[.05,1.72]){const g=a+t*.35,X=x+l*Math.cos(g),Y=y+l*Math.sin(g),n=g+1.57,k=7;fr+=`M${x} ${y}Q${x+l*.45*Math.cos(g)+k*Math.cos(n)} ${y+l*.45*Math.sin(g)+k*Math.sin(n)} ${X} ${Y+9}Q${x+l*.45*Math.cos(g)-k*Math.cos(n)} ${y+l*.45*Math.sin(g)-k*Math.sin(n)} ${x} ${y}Z`}}
 $('#fr').setAttribute('d',fr);
 $('#serv').innerHTML=[['#paket','mt','Tur harian sampai paket menginap.','Mulai '+rp(Math.min(...P.map(p=>p[3])))],['#rental','ky','Setir sendiri, bebas atur rute.','Mulai '+min('lepas'),'lepas'],['#rental','wh','Duduk santai, driver yang mengantar.','Mulai '+min('driver'),'driver'],['#rental','mo','Matic untuk keliling jarak dekat.','Mulai '+min('motor'),'motor'],['#kontak','pl','Dijemput sesuai jadwal penerbangan.','Hubungi kami']].map((s,i)=>`<a href="${s[0]}"${s[4]?` data-r="${s[4]}"`:''}>${ic(s[1])}<h3>${layanan[i]}</h3><p>${s[2]}</p><b>${s[3]}</b></a>`).join('');
-$('#dest').innerHTML=D.map((d,i)=>`<button class="shade" data-d="${i}"><img class="cov" src="img/${d[1]}.jpg" alt=""><h3>${ic('mp')}${d[0]}</h3><small>${d[2].join(', ')}</small><span class="go">${ic('ar')}</span></button>`).join('')+`<button class="own" data-m="Paket custom">${ic('mp')}<h3>Tujuan lain</h3><small>Sebutkan tempatnya, kami bantu susun rutenya</small></button>`;
-$('#style').innerHTML=[['Petualangan','rinjani','mt','Gunung, air terjun, dan jalur trekking.'],['Santai','pantai','su','Pantai, pulau kecil, dan matahari terbenam.'],['Budaya','sade','tp','Kampung adat dan tradisi setempat.']].map(s=>`<article><span class="ring">${ic(s[2])}</span><div class="shade"><img class="cov" src="img/${s[1]}.jpg" alt=""><h3 style="font-size:26px">${s[0]}</h3><p>${s[3]}</p><button class="btn" data-c="${s[0]}">Pilih ${s[0].toLowerCase()}${ic('ar')}</button></div></article>`).join('');
+$('#dest').innerHTML=D.map((d,i)=>`<article class="shade"><img class="cov" src="img/${d[1]}.jpg" alt=""><button class="lv" data-l="${d[0]}" aria-pressed="false" aria-label="Simpan ${d[0]}">${ic('hr')}</button><button class="card" data-d="${i}"><h3>${ic('mp')}${d[0]}</h3><small>${d[2].join(', ')}</small><span class="go">${ic('ar')}</span></button></article>`).join('')+`<button class="own" data-m="Paket custom">${ic('mp')}<h3>Tujuan lain</h3><small>Sebutkan tempatnya, kami bantu susun rutenya</small></button>`;
+$('#style').innerHTML=[['Petualangan','pendaki','mt','Gunung, air terjun, dan jalur trekking.'],['Santai','pantai','su','Pantai, pulau kecil, dan matahari terbenam.'],['Budaya','sade','tp','Kampung adat dan tradisi setempat.']].map(s=>`<article><span class="ring">${ic(s[2])}</span><div class="shade"><img class="cov" src="img/${s[1]}.jpg" alt=""><h3 style="font-size:26px">${s[0]}</h3><p>${s[3]}</p><button class="btn" data-c="${s[0]}">Pilih ${s[0].toLowerCase()}${ic('ar')}</button></div></article>`).join('');
 const pak=c=>{$('#ptabs').innerHTML=['Semua','Petualangan','Santai','Budaya'].map(x=>`<button data-c="${x}" data-stay="1" aria-pressed="${x==c}">${x}</button>`).join('');
  $('#pk').innerHTML=P.filter(p=>c=='Semua'||p[5].includes(c)).map(p=>`<article><div class="im"><img src="img/${p[1]}.jpg" alt="">${p[6]?`<em>${p[6]}</em>`:''}</div><div class="in"><h3>${p[0]}</h3><span>${ic('tm')}${p[2]}</span><p>${p[4]}</p><div class="pr"><div>Mulai<b>${rp(p[3])}</b>per orang</div><button class="btn" data-m="Paket: ${p[0]}">Pesan</button></div></div></article>`).join('')};
 pak('Semua');
+const fav=new Set(),label=()=>$('#sv').innerHTML=(fav.size?`Minta penawaran ${fav.size} destinasi tersimpan`:'Tanya semua destinasi')+ic('ar');label();
 let sv='lepas';
 const hari=()=>Math.max(1,Math.min(30,Math.floor(+$('#c-d').value)||1));
 const calc=()=>{const v=V[$('#c-v').value],n=hari(),a=$('#c-air').checked,h=cost(v,sv),t=h*n+(a?ANTAR:0);
@@ -284,6 +294,7 @@ const rent=s=>{const o=$('#c-v').value;sv=s;const L=list(s);
  $('#c-v').innerHTML=L.map(v=>`<option value="${V.indexOf(v)}">${v[1]}</option>`).join('');if(L.includes(V[o]))$('#c-v').value=o;
  $('#c-info').textContent=SV[s][2];calc()};
 rent('lepas');$('#fr2').addEventListener('input',calc);
+$('#fd').innerHTML=D.map(x=>`<a href="#destinasi">${x[0]}</a>`).join('');
 $('#ok').innerHTML=['Rute bisa disesuaikan','Mobil dan motor siap pakai','Dengan atau tanpa driver','Antar jemput bandara'].map(t=>`<li>${ic('ck')}${t}</li>`).join('');
 $('#steps').innerHTML=[['mt','Pilih paket atau kendaraan','Lihat pilihan di atas, atau minta rute sendiri.'],['ch','Chat lewat WhatsApp','Admin mengonfirmasi jadwal, ketersediaan, dan harga akhir.'],['wl','Bayar DP 30%','Jadwal Anda dikunci setelah DP diterima.'],['pl','Berangkat','Driver atau kendaraan siap di titik jemput Anda.']].map(s=>`<li>${ic(s[0])}<h3>${s[1]}</h3><p>${s[2]}</p></li>`).join('');
 $('#faq').innerHTML=[['Apa syarat sewa mobil atau motor?','KTP dan SIM yang masih berlaku sesuai jenis kendaraan: SIM A untuk mobil, SIM C untuk motor.'],['Berapa DP yang harus dibayar?','DP 30% untuk mengunci jadwal. Sisanya dilunasi saat perjalanan dimulai, tunai atau transfer.'],['Apakah bisa dijemput di bandara?','Bisa. Kirim nomor dan jam penerbangan, driver atau kendaraan sewa menyesuaikan jadwal kedatangan Anda.'],['Apakah bisa membuat paket sendiri?','Bisa. Ceritakan tanggal, jumlah orang, dan tempat yang ingin dikunjungi. Kami susunkan rute dan harganya.'],['Bagaimana jika cuaca buruk?','Jadwal bisa dipindah ke hari lain atau tujuannya diganti sesuai kesepakatan.']].map((f,i)=>`<details name="f"${i?'':' open'}><summary>${f[0]}${ic('dn')}</summary><p>${f[1]}</p></details>`).join('');
@@ -296,17 +307,19 @@ const on=(f,g)=>$(f).onsubmit=e=>{e.preventDefault();send(halo+g())},v=i=>$(i).v
 on('#fq',()=>`saya ingin meminta penawaran.\nNama: ${v('#q-nama')}\nLayanan: ${v('#q-layanan')}\nTanggal: ${tgl(v('#q-tgl'))}`);
 on('#fb',()=>`saya ingin konsultasi rencana perjalanan: ${v('#b-tujuan')}`);
 on('#fr2',()=>{const[c,n,a,t]=calc();return`saya ingin sewa kendaraan.\nLayanan: ${SV[sv][0]}\nUnit: ${c[1]}\nMulai: ${tgl(v('#c-t'))}, ${n} hari${a?'\nAntar jemput di bandara: ya':''}\nEstimasi: ${rp(t)}\nApakah tersedia?`});
-on('#fk',()=>`saya ingin memesan.\nNama: ${v('#k-nama')}\nMinat: ${v('#k-minat')}\nTanggal: ${tgl(v('#k-tgl'))}\nPeserta: ${v('#k-org')} orang${v('#k-cat')?'\nCatatan: '+v('#k-cat'):''}`);
+on('#fk',()=>`saya ingin memesan.\nNama: ${v('#k-nama')}\nMinat: ${v('#k-minat')}\nTanggal: ${tgl(v('#k-tgl'))}\nPeserta: ${v('#k-org')} orang${fav.size?'\nDestinasi disukai: '+[...fav].join(', '):''}${v('#k-cat')?'\nCatatan: '+v('#k-cat'):''}`);
 const nav=o=>{$('#nv').classList.toggle('show',o);$('#mb').setAttribute('aria-expanded',o)};
 $('#mb').onclick=()=>nav(!$('#nv').classList.contains('show'));
-document.addEventListener('click',e=>{if(e.target==d)return d.close();const b=e.target.closest('[data-c],[data-r],[data-v],[data-d],[data-m],#x,#nv a');if(!b)return;const s=b.dataset;
+document.addEventListener('click',e=>{if(e.target==d)return d.close();const b=e.target.closest('[data-c],[data-r],[data-v],[data-d],[data-m],[data-l],#x,#nv a');if(!b)return;const s=b.dataset;
  if(b.id=='x')d.close();
  else if(s.c){pak(s.c);if(s.stay)$(`#ptabs [data-c=${s.c}]`).focus();else $('#paket').scrollIntoView()}
  else if(s.r){rent(s.r);if(b.closest('#rtabs'))$(`#rtabs [data-r=${s.r}]`).focus()}
  else if(s.v){$('#c-v').value=s.v;calc();if(innerWidth<=1120)$('#fr2').scrollIntoView()}
  else if(s.d){const x=D[s.d];d.innerHTML=`<img src="img/${x[1]}.jpg" alt="">${close}<div class="in"><h2 id="dt">${x[0]}</h2><p>Tempat yang bisa dikunjungi:</p><ul>${x[2].map(t=>`<li>${t}</li>`).join('')}</ul><p>Durasi dan harga menyesuaikan jumlah peserta.</p><button class="btn" data-m="Wisata ${x[0]}">Minta penawaran${ic('ar')}</button></div>`;d.showModal()}
+ else if(s.l){const o=!fav.has(s.l);o?fav.add(s.l):fav.delete(s.l);b.setAttribute('aria-pressed',o);label()}
  else if(s.m){if(d.open)d.close();$('#k-minat').value=s.m;$('#fk').scrollIntoView();$('#k-nama').focus({preventScroll:true})}
  else nav(false)});
+const hd=$('header'),sc=()=>hd.classList.toggle('solid',scrollY>120||$('#nv').classList.contains('show'));addEventListener('scroll',sc,{passive:true});sc();$('#mb').addEventListener('click',sc);
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const a=$(`#nv a[href="#${e.target.id}"]`);if(a){document.querySelectorAll('#nv a').forEach(n=>n.classList.toggle('on',n==a))}}}),{rootMargin:'-45% 0px -50%'});
 document.querySelectorAll('section[id]').forEach(s=>io.observe(s));
 }
