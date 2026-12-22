@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<title>HAI Tour & Travel</title>
+<meta name="claude:search" content="Preview website biro perjalanan HAI Tour & Travel Cirebon. Pengunjung melihat paket wisata, memilih rental mobil dan motor, lalu menyusun pesan pemesanan WhatsApp. Tampilan navy dan emas dengan foto destinasi Indonesia. Nama lain: landing page travel agent, company profile tour and travel.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="HAI Tour & Travel Cirebon: paket wisata, rental mobil lepas kunci atau dengan driver, rental motor, dan antar jemput bandara.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/emblem.png">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--navy:#0a1a2f;--navy2:#13294a;--gold:#e0ab45;--deep:#8a5c0d;--sand:#f6f1e6;--ink:#14233a;--mute:#53607a;--line:#e3dccb;--r:16px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,60px)}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:22px}
+p{margin:0}a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}
+section{padding-block:clamp(56px,7vw,100px)}
+.sand{background:var(--sand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:6px 8px 6px 22px;border:0;border-radius:99px;background:var(--navy);color:#fff;font-weight:600;text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--navy2)}
+.btn i{display:grid;place-items:center;width:36px;height:36px;flex:none;border-radius:50%;background:var(--gold);color:var(--navy)}
+.btn.g{background:var(--gold);color:var(--navy)}.btn.g:hover{background:#edbd5e}.btn.g i{background:var(--navy);color:var(--gold)}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px 48px;flex-wrap:wrap;margin-bottom:36px}
+.head p{color:var(--mute);max-width:46ch}.head>div{flex:1 1 420px}
+.note{font-size:14px;color:var(--mute);margin-top:22px}
+
+.demo{background:var(--gold);color:var(--navy);text-align:center;font-size:14px;font-weight:600;padding:7px 16px}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+header .w{display:flex;align-items:center;gap:24px;height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:22px/1.1 Marcellus,serif;color:#fff;margin-right:auto}
+.brand img{width:74px}
+nav{display:flex;gap:4px}
+nav a{padding:10px 14px;border-radius:99px;text-decoration:none;font-size:15px;font-weight:500}nav a:hover{background:var(--navy2);color:var(--gold)}
+#mb{display:none;width:46px;height:46px;border:1px solid #ffffff40;border-radius:50%;background:none;color:#fff;place-items:center;cursor:pointer}
+
+.hero{position:relative;padding:0;background:linear-gradient(#0000 0 calc(100% - 90px),#fff 0)}
+.hero .bg{position:absolute;inset:0 0 90px;background:linear-gradient(90deg,#0a1a2ff2,#0a1a2fb0 48%,#0a1a2f40),linear-gradient(0deg,#0a1a2fd9,#0000 45%),url(img/dieng.jpg) center 40%/cover}
+.hero .w{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:26px 48px;padding-top:clamp(40px,6vw,76px)}
+.lead{color:#fff;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:22px}
+.lead>p{font-size:18px;max-width:50ch;color:#e6ebf4}
+.lead .tag{display:flex;gap:10px;align-items:center;color:var(--gold);font-weight:600;font-size:16px}
+.row{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(3,auto);gap:16px clamp(20px,4vw,56px);margin-top:14px}
+.stats b{display:block;font:400 clamp(30px,3.4vw,42px)/1 Marcellus,serif;color:var(--gold);margin-bottom:6px}
+.stats span{font-size:15px}
+.side{grid-row:span 2;display:grid;gap:14px}
+.side a{position:relative;display:flex;flex-direction:column;justify-content:end;min-height:186px;padding:18px;border-radius:var(--r);overflow:hidden;color:#fff;text-decoration:none;isolation:isolate}
+.side p{font-size:15px;margin-top:4px}
+.cov{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .5s}
+.shade::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#0a1a2ff0,#0a1a2fa6 38%,#0a1a2f00 66%)}
+.gal .shade::after{background:linear-gradient(0deg,#0a1a2fd9,#0a1a2f00 48%)}
+a:hover>.cov,button:hover>.cov{transform:scale(1.05)}
+form{display:grid;gap:14px}
+.quick{background:var(--sand);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:end}
+.quick div{display:grid;grid-template-columns:1fr 1.2fr 1fr auto;gap:12px;align-items:end}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border:1px solid #cfc6b1;border-radius:10px;background:#fff;font-size:16px;font-weight:400}
+.quick h2{font-size:24px}
+
+.about{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.pic{position:relative;padding-bottom:70px}
+.pic>img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--r)}
+.pic div{position:absolute;right:0;bottom:0;width:min(82%,400px);background:var(--navy);color:#fff;padding:24px;border-radius:var(--r) 0 var(--r) var(--r);border:6px solid #fff}
+.pic h3{color:var(--gold);margin-bottom:8px}.pic p{font-size:15px}
+.txt{display:grid;gap:20px;justify-items:start}.txt>p{color:var(--mute)}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vm div{background:var(--sand);border-radius:var(--r);padding:20px}.vm h3{margin-bottom:8px}.vm p{font-size:15px;color:var(--mute)}
+
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cards button{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:end;align-items:stretch;gap:6px;min-height:380px;padding:18px;border:0;border-radius:var(--r);color:#fff;text-align:left;cursor:pointer}
+.cards em{position:absolute;top:14px;left:14px;background:var(--navy);color:var(--gold);font-style:normal;font-weight:600;font-size:14px;padding:5px 12px;border-radius:8px}
+.cards h3{font-size:25px}.cards small{font-size:14px;line-height:1.45}
+.cards strong{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ffffff4d;padding-top:10px;margin-top:6px;font-size:15px;font-weight:600;color:var(--gold)}
+
+.cta{position:relative;isolation:isolate;color:#fff;padding-block:64px;overflow:hidden;background:var(--navy)}
+.cta .cov{object-position:center 45%}.cta::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0a1a2ff5,#0a1a2f80)}
+.cta .w{display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}.cta p{margin-top:10px;max-width:52ch}
+
+.serv{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.serv article{grid-column:span 2;background:#fff;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.serv article:nth-child(n+4){grid-column:span 3}
+.serv .im{height:200px;flex:none;overflow:hidden;background:#fff;border-bottom:1px solid var(--line)}
+.serv .im img{width:100%;height:100%;object-fit:cover}.serv .im.v img{object-fit:contain;padding:16px}
+.serv .in{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1;align-items:flex-start}
+.serv p{color:var(--mute);font-size:15.5px;flex:1}
+.lk{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--deep);font-weight:700;text-decoration:none;background:none;border:0;padding:0;cursor:pointer}.lk:hover{text-decoration:underline}
+
+.tabs{display:flex;gap:8px}
+.tabs button{min-height:46px;padding:0 22px;border-radius:99px;border:1px solid var(--navy);background:none;font-weight:600;cursor:pointer}
+.tabs [aria-pressed=true]{background:var(--navy);color:var(--gold)}
+#fleet{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+#fleet article{align-content:start;border:1px solid var(--line);border-radius:var(--r);padding:20px;display:grid;gap:6px;justify-items:start}
+#fleet img{width:100%;height:170px;object-fit:contain;margin-bottom:8px}
+#fleet p{color:var(--mute);font-size:15px}
+
+.why{background:var(--navy);color:#fff}
+.why .w{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.mos{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:210px 210px;gap:14px}
+.mos img{width:100%;height:100%;object-fit:cover;border-radius:var(--r)}.mos img:first-child{grid-row:span 2}
+.why ol{list-style:none;margin:28px 0 0;padding:0}
+.why li{display:flex;gap:18px;padding:18px 0;border-top:1px solid #ffffff2e}
+.why li svg{width:28px;height:28px;color:var(--gold);margin-top:3px}.why li p{color:#cdd6e5;margin-top:4px}
+
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px}
+.gal figure{position:relative;isolation:isolate;margin:0;border-radius:var(--r);overflow:hidden;display:flex;align-items:end;padding:14px;color:#fff;font-weight:600}
+.gal figure:nth-child(1),.gal figure:nth-child(6){grid-column:span 2}
+
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,72px);align-items:start}
+.faq>div:first-child p{color:var(--mute);margin:16px 0 24px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px}
+summary{list-style:none;cursor:pointer;padding:16px 20px;font-weight:600;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}details[open] summary{background:var(--navy);color:#fff;border-radius:11px 11px 0 0}
+details[open] svg{transform:rotate(180deg)}details p{padding:16px 20px;color:var(--mute)}
+
+.contact{position:relative;isolation:isolate;overflow:hidden;color:#fff}
+.contact::after{content:"";position:absolute;inset:0;z-index:-1;background:#0a1a2fd4}
+.contact .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.contact form{background:#fff;color:var(--ink);padding:clamp(20px,3vw,32px);border-radius:var(--r)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+dl{margin:28px 0 0;display:grid;gap:18px}dt{color:var(--gold);font-weight:600}dd{margin:2px 0 0}
+
+footer{background:var(--navy);color:#d5dcea;padding:60px 0 24px;border-top:3px solid var(--gold)}
+footer .w>div{display:grid;grid-template-columns:1.1fr 1fr 1fr 1.3fr;gap:36px}
+footer h3{color:var(--gold);margin-bottom:12px;font-size:20px}
+footer a{display:block;padding:7px 0;text-decoration:none}footer a:hover{color:var(--gold)}
+footer .logo{width:220px;border-radius:12px}
+footer .end{border-top:1px solid #ffffff2e;margin-top:36px;padding-top:20px;font-size:13.5px;line-height:1.7}footer .end a{display:inline;padding:0;text-decoration:underline}
+
+dialog{border:0;border-radius:20px;padding:0;width:min(560px,calc(100% - 32px));max-height:88vh;color:var(--ink)}
+dialog::backdrop{background:#0a1a2fc7}
+#dlg>img{width:100%;height:210px;object-fit:cover}
+#dlg .in{padding:26px;display:grid;gap:14px;justify-items:start}
+#dlg ul{margin:0;padding-left:20px}#dlg pre{width:100%;margin:0;padding:16px;background:var(--sand);border-radius:12px;font:15px/1.6 "Plus Jakarta Sans",sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}
+#x{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;cursor:pointer}
+
+@media(max-width:1080px){
+ #mb{display:grid}nav{display:none;position:absolute;inset:76px 0 auto;background:var(--navy);flex-direction:column;padding:12px 20px 20px;border-top:1px solid #ffffff2e}nav.on{display:flex}nav a{padding:13px 10px;font-size:17px}
+ .hero .w{grid-template-columns:1fr}.side{grid-row:auto;grid-template-columns:repeat(3,1fr);order:3}.side a{min-height:200px;padding:14px}
+ .hero{background:#fff}.hero .bg{bottom:330px}.quick div{grid-template-columns:1fr 1fr}
+ .cards{grid-template-columns:1fr 1fr}footer .w>div{grid-template-columns:1fr 1fr}
+}
+@media(max-width:820px){.about,.why .w,.faq,.contact .w{grid-template-columns:1fr}.serv article,.serv article:nth-child(n+4){grid-column:span 3}.serv article:last-child{grid-column:1/-1}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}}
+@media(max-width:560px){
+ header .btn{display:none}.brand img{width:62px}.brand{font-size:19px}
+ .side{grid-template-columns:1fr}.side a{min-height:150px}.hero .bg{bottom:720px}
+ .quick div,.two,.vm{grid-template-columns:1fr}.serv{display:block}.serv article{margin-bottom:16px}
+ .cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding-inline:20px;scroll-padding:20px}.cards button{flex:0 0 80%;scroll-snap-align:start}
+ #fleet{grid-template-columns:1fr 1fr;gap:12px}#fleet article{padding:14px}#fleet img{height:100px}#fleet h3{font-size:19px}
+ .mos{grid-template-rows:150px 150px}footer .w>div{grid-template-columns:1fr}.stats{gap:16px 22px}.stats span{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="ar" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+<symbol id="dn" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="mn" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="cl" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="pl" viewBox="0 0 24 24"><path d="M21 3 3 10l7 3 3 7zM10 13l5-5"/></symbol>
+<symbol id="ky" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.5"/><path d="M11.5 11.5 20 3M16 7l3 3"/></symbol>
+<symbol id="mp" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+<symbol id="ch" viewBox="0 0 24 24"><path d="M4 20l1.500-4.500A8 8 0 1 1 8.500 18.500z"/></symbol></defs></svg>
+
+<div class="demo">Preview desain. Paket, durasi, dan armada masih data contoh.</div>
+<header><div class="w"><a class="brand" href="#beranda"><img src="img/emblem.png" alt="">HAI Tour &amp; Travel</a>
+<nav id="nv" aria-label="Menu utama"><a href="#beranda">Beranda</a><a href="#tentang">Tentang</a><a href="#paket">Paket wisata</a><a href="#layanan">Layanan</a><a href="#armada">Armada</a><a href="#galeri">Galeri</a><a href="#kontak">Kontak</a></nav>
+<a class="btn g" href="#kontak">Pesan sekarang<i><svg><use href="#ar"/></svg></i></a>
+<button id="mb" aria-label="Buka menu" aria-expanded="false" aria-controls="nv"><svg><use href="#mn"/></svg></button></div></header>
+<main>
+<section class="hero" id="beranda"><div class="bg"></div><div class="w">
+<div class="lead"><span class="tag"><svg><use href="#pl"/></svg>One Stop Tourism Service</span>
+<h1>Liburan, kendaraan, dan antar jemput dalam satu tempat</h1>
+<p>Biro perjalanan wisata dari Cirebon. Pilih paket wisata, sewa mobil atau motor, sampai antar jemput bandara, semuanya lewat satu kontak.</p>
+<div class="row"><a class="btn g" href="#paket">Lihat paket wisata<i><svg><use href="#ar"/></svg></i></a><a class="lk" style="color:#fff" href="#kontak"><svg><use href="#ch"/></svg>Konsultasi rencana perjalanan</a></div>
+<div class="stats"><div><b>5</b><span>Layanan</span></div><div><b id="np">8</b><span>Pilihan paket</span></div><div><b id="nf">9</b><span>Tipe kendaraan</span></div></div></div>
+<div class="side">
+<a class="shade" href="#paket"><img class="cov" src="img/pantai.jpg" alt=""><h3>Paket wisata</h3><p>Bandung, Dieng, Bromo, sampai Lombok</p></a>
+<a class="shade" href="#armada"><img class="cov" src="img/sopir.jpg" alt=""><h3>Rental mobil</h3><p>Lepas kunci atau dengan driver</p></a>
+<a class="shade" href="#layanan"><img class="cov" src="img/sayap.jpg" alt=""><h3>Antar jemput bandara</h3><p>Berangkat dan pulang lebih tenang</p></a></div>
+<form class="quick" id="fq"><h2>Minta penawaran</h2><div>
+<label for="q-nama">Nama<input id="q-nama" autocomplete="name" placeholder="Nama Anda" required></label>
+<label for="q-layanan">Layanan<select id="q-layanan"></select></label>
+<label for="q-tgl">Tanggal<input id="q-tgl" type="date" required></label>
+<button class="btn">Kirim<i><svg><use href="#ar"/></svg></i></button></div></form>
+</div></section>
+
+<section id="tentang"><div class="w about">
+<div class="pic"><img src="img/sunyaragi.jpg" alt="Taman Gua Sunyaragi, Cirebon"><div><h3>Berangkat dari Cirebon</h3><p>HAI Tour &amp; Travel berada di bawah naungan PT Haji Abdullah Iman Cirebon (PT HAI Cirebon).</p></div></div>
+<div class="txt"><h2>Teman perjalanan Anda, dari rencana sampai pulang</h2>
+<p>Kami adalah biro perjalanan wisata yang berkantor di Gegesik, Kabupaten Cirebon. Kebutuhan perjalanan keluarga, rombongan, maupun kantor bisa diurus sekaligus: tujuan wisata, kendaraan, driver, dan transfer bandara.</p>
+<div class="vm"><div><h3>Visi</h3><p>Menjadi pilihan utama masyarakat Cirebon untuk layanan wisata yang lengkap dan tepercaya.</p></div><div><h3>Misi</h3><p>Memberi layanan yang mudah dipesan, jelas biayanya, dan nyaman dijalani.</p></div></div>
+<a class="btn" href="#kontak">Hubungi kami<i><svg><use href="#ar"/></svg></i></a></div></div></section>
+
+<section id="paket" class="sand"><div class="w"><div class="head"><div><h2>Paket wisata pilihan</h2></div><p>Klik paket untuk melihat tujuan yang dikunjungi. Rute dan durasi bisa disesuaikan dengan rombongan Anda.</p></div>
+<div class="cards" id="cards"></div><p class="note">Isi preview: paket dan durasi masih contoh, menunggu data resmi.</p></div></section>
+
+<section class="cta"><img class="cov" src="img/bromo.jpg" alt=""><div class="w"><div><h2>Punya tujuan sendiri?</h2><p>Sebutkan tujuan, tanggal, dan jumlah peserta. Kami bantu susun rute dan kendaraannya.</p></div><a class="btn g" href="#kontak">Susun perjalanan<i><svg><use href="#ar"/></svg></i></a></div></section>
+
+<section id="layanan" class="sand"><div class="w"><div class="head"><div><h2>Lima layanan untuk satu perjalanan</h2></div></div><div class="serv" id="serv"></div></div></section>
+
+<section id="armada"><div class="w"><div class="head"><div><h2>Pilih kendaraan Anda</h2></div><div class="tabs" style="flex:none" role="group" aria-label="Jenis kendaraan"><button data-t="mobil" aria-pressed="true">Mobil</button><button data-t="motor" aria-pressed="false">Motor</button></div></div>
+<div id="fleet"></div><p class="note">Isi preview: daftar unit masih contoh. Ketersediaan, tahun, dan warna mengikuti armada yang siap.</p></div></section>
+
+<section class="why"><div class="w"><div class="mos"><img src="img/kebunteh.jpg" alt="Hamparan kebun teh"><img src="img/orchid.jpg" alt="Jembatan di hutan pinus"><img src="img/sade.jpg" alt="Rumah adat Sasak di Lombok"></div>
+<div><h2>Perjalanan lebih mudah kalau diurus di satu tempat</h2><ol>
+<li><svg><use href="#mp"/></svg><div><h3>Wisata dan transportasi sekaligus</h3><p>Tidak perlu mencari agen tur dan rental secara terpisah.</p></div></li>
+<li><svg><use href="#ky"/></svg><div><h3>Bebas pilih cara jalan</h3><p>Setir sendiri dengan lepas kunci, atau duduk santai bersama driver.</p></div></li>
+<li><svg><use href="#ch"/></svg><div><h3>Pesan cukup lewat chat</h3><p>Isi formulir, pesan WhatsApp tersusun otomatis, lalu tinggal dikirim.</p></div></li></ol></div></div></section>
+
+<section id="galeri"><div class="w"><div class="head"><div><h2>Galeri destinasi</h2></div><p>Sebagian tempat yang bisa masuk ke rencana perjalanan Anda.</p></div><div class="gal" id="gal"></div></div></section>
+
+<section class="sand"><div class="w faq"><div><h2>Yang sering ditanyakan</h2><p>Belum menemukan jawabannya? Tanyakan langsung kepada kami.</p><a class="btn" href="#kontak">Ajukan pertanyaan<i><svg><use href="#ar"/></svg></i></a></div><div id="faq"></div></div></section>
+
+<section class="contact" id="kontak"><img class="cov" src="img/merese.jpg" alt=""><div class="w"><div><h2>Mulai rencanakan perjalanan Anda</h2>
+<dl><div><dt>Kantor</dt><dd>Jl. Blok V, Desa Gegesik Kidul, Kecamatan Gegesik, Kabupaten Cirebon 45164</dd></div><div><dt>WhatsApp</dt><dd id="wa">Nomor menyusul</dd></div><div><dt>Website</dt><dd>haitourtravel.com</dd></div></dl></div>
+<form id="fk"><h3>Formulir pemesanan</h3>
+<label for="k-nama">Nama lengkap<input id="k-nama" autocomplete="name" required></label>
+<label for="k-layanan">Layanan<select id="k-layanan"></select></label>
+<div class="two"><label for="k-tgl">Tanggal berangkat<input id="k-tgl" type="date" required></label><label for="k-org">Jumlah peserta<input id="k-org" type="number" min="1" value="2" required></label></div>
+<label for="k-cat">Tujuan atau catatan<textarea id="k-cat" rows="3" placeholder="Contoh: Cirebon ke Dieng, 2 hari"></textarea></label>
+<button class="btn">Susun pesan WhatsApp<i><svg><use href="#ar"/></svg></i></button></form></div></section>
+</main>
+<footer><div class="w"><div><img class="logo" src="img/logo.jpg" alt="Logo HAI MR B Tour & Travel, One Stop Tourism Service">
+<section style="padding:0"><h3>Menu</h3><a href="#tentang">Tentang kami</a><a href="#paket">Paket wisata</a><a href="#armada">Armada</a><a href="#galeri">Galeri</a></section>
+<section style="padding:0"><h3>Layanan</h3><span id="fs"></span></section>
+<section style="padding:0"><h3>Legalitas</h3><p>PT Haji Abdullah Iman Cirebon<br>(PT HAI Cirebon)</p><p style="margin-top:10px">AHU, NPWP, NIB, KBLI: menyusul</p></section></div>
+<p class="end">© 2026 HAI Tour &amp; Travel. Foto Taman Gua Sunyaragi: Pijri Paijar, <a href="https://commons.wikimedia.org/wiki/File:Taman_Gua_Sunyaragi_53.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, ukuran disesuaikan. Sebagian foto dari Unsplash.</p></div></footer>
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+<script>
+{
+// Isi nomor WhatsApp klien di sini, format 62xxxxxxxxxx
+const WA='';
+const $=s=>document.querySelector(s), ic=n=>`<svg><use href="#${n}"/></svg>`;
+const services=[
+ ['Paket Wisata','kebunteh','Perjalanan keluarga, rombongan, atau kantor dengan tujuan dan durasi yang bisa disesuaikan.'],
+ ['Rental Mobil Lepas Kunci','avanza','Setir sendiri dan atur waktu sesuka Anda, untuk kebutuhan harian maupun luar kota.',1],
+ ['Rental Mobil + Driver','sopir','Duduk santai sepanjang jalan. Driver mengantar sesuai rute yang disepakati.'],
+ ['Rental Motor','nmax','Skuter matic yang praktis untuk keliling kota atau wisata jarak dekat.',1],
+ ['Antar Jemput Bandara','sayap','Dijemput dari rumah atau bandara sesuai jadwal penerbangan Anda.']];
+const packs=[
+ ['Lembang','tangkuban','1 hari',['Tangkuban Parahu','Orchid Forest Cikole','Pusat oleh-oleh Bandung']],
+ ['Ciwidey','pinisi','1 hari',['Situ Patenggang','Kebun teh Rancabali','Kawah Putih']],
+ ['Dieng','dieng','2 hari 1 malam',['Telaga Warna','Kawah Sikidang','Kompleks Candi Arjuna']],
+ ['Yogyakarta','borobudur','3 hari 2 malam',['Candi Borobudur','Candi Prambanan','Malioboro']],
+ ['Bromo','bromo','3 hari 2 malam',['Matahari terbit Penanjakan','Kawah Bromo','Pasir Berbisik']],
+ ['Bali','bali','4 hari 3 malam',['Ulun Danu Beratan','Tanah Lot','Pantai Kuta']],
+ ['Pantai Lombok','pantai','3 hari 2 malam',['Pantai Selong Belanak','Bukit Merese','Kawasan Mandalika']],
+ ['Budaya Lombok','airterjun','3 hari 2 malam',['Desa adat Sade','Air Terjun Tiu Kelep','Sentra tenun Sukarara']]];
+const fleet={mobil:[['Toyota Avanza','avanza','7 penumpang'],['Toyota Kijang Innova','innova','7 penumpang'],['Toyota Calya','calya','7 penumpang'],['Honda Brio','brio','5 penumpang']],
+ motor:[['Yamaha NMAX','nmax','Skuter matic, 155 cc'],['Honda PCX','pcx','Skuter matic, 160 cc'],['Honda ADV','adv','Skuter matic, 160 cc'],['Honda Vario','vario','Skuter matic'],['Honda BeAT','beat','Skuter matic, 110 cc']]};
+const gal=[['merese','Bukit Merese, Lombok'],['tangkuban','Tangkuban Parahu'],['orchid','Orchid Forest Cikole'],['sade','Desa Sade, Lombok'],['airterjun','Air terjun di Lombok'],['dieng','Telaga Warna, Dieng']];
+const faq=[['Apakah mobil bisa disewa tanpa driver?','Bisa. Pilih layanan Rental Mobil Lepas Kunci. Syarat dokumen sewa akan kami sampaikan saat pemesanan.'],
+ ['Apakah rute paket wisata bisa diubah?','Bisa. Tuliskan tujuan yang Anda inginkan di kolom catatan, lalu kami sesuaikan rute dan durasinya.'],
+ ['Bagaimana cara memesan?','Isi formulir di halaman ini. Pesan WhatsApp tersusun otomatis dan tinggal Anda kirim kepada kami.'],
+ ['Berapa biayanya?','Biaya bergantung pada tujuan, kendaraan, durasi, dan jumlah peserta. Kirim rencana Anda untuk mendapat penawaran.']];
+$('#cards').innerHTML=packs.map((p,i)=>`<button class="shade" data-p="${i}"><img class="cov" src="img/${p[1]}.jpg" alt=""><em>${p[2]}</em><h3>${p[0]}</h3><small>${p[3].join(', ')}</small><strong>Hubungi untuk harga ${ic('ar')}</strong></button>`).join('');
+$('#serv').innerHTML=services.map(s=>`<article><div class="im${s[3]?' v':''}"><img src="img/${s[1]}.jpg" alt=""></div><div class="in"><h3>${s[0]}</h3><p>${s[2]}</p><button class="lk" data-s="${s[0]}">Pesan layanan ini ${ic('ar')}</button></div></article>`).join('');
+$('#gal').innerHTML=gal.map(g=>`<figure class="shade"><img class="cov" src="img/${g[0]}.jpg" alt=""><figcaption>${g[1]}</figcaption></figure>`).join('');
+$('#faq').innerHTML=faq.map((f,i)=>`<details name="f"${i?'':' open'}><summary>${f[0]}${ic('dn')}</summary><p>${f[1]}</p></details>`).join('');
+$('#fs').innerHTML=services.map(s=>`<a href="#layanan">${s[0]}</a>`).join('');
+$('#np').textContent=packs.length;$('#nf').textContent=fleet.mobil.length+fleet.motor.length;
+for(const id of['#q-layanan','#k-layanan'])$(id).innerHTML=services.map(s=>`<option>${s[0]}</option>`).join('');
+if(WA)$('#wa').textContent='+'+WA;
+const show=t=>{$('#fleet').innerHTML=fleet[t].map(f=>`<article><img src="img/${f[1]}.jpg" alt="${f[0]}"><h3>${f[0]}</h3><p>${f[2]}</p><button class="lk" data-s="${t=='mobil'?'Rental Mobil Lepas Kunci':'Rental Motor'}" data-n="Unit: ${f[0]}">Pesan unit ini ${ic('ar')}</button></article>`).join('');
+ document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==t))};
+show('mobil');
+const d=$('#dlg'),close=`<button id="x" aria-label="Tutup">${ic('cl')}</button>`;
+const book=(s,n)=>{if(d.open)d.close();$('#k-layanan').value=s;if(n)$('#k-cat').value=n;$('#kontak').scrollIntoView();$('#k-nama').focus({preventScroll:true})};
+const tgl=v=>v.split('-').reverse().join('/');
+const send=t=>{d.innerHTML=`${close}<div class="in"><h2 id="dt" style="font-size:30px;padding-right:44px">Pesan siap dikirim</h2><pre></pre><a class="btn g" target="_blank" rel="noopener">Buka WhatsApp<i>${ic('ar')}</i></a>${WA?'':'<p class="note" style="margin:0">Preview: nomor admin belum diisi, jadi WhatsApp akan meminta Anda memilih kontak.</p>'}</div>`;
+ d.querySelector('pre').textContent=t;d.querySelector('a').href=`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;d.showModal()};
+$('#fq').onsubmit=e=>{e.preventDefault();send(`Halo HAI Tour & Travel, saya ingin meminta penawaran.\nNama: ${$('#q-nama').value}\nLayanan: ${$('#q-layanan').value}\nTanggal: ${tgl($('#q-tgl').value)}`)};
+$('#fk').onsubmit=e=>{e.preventDefault();const c=$('#k-cat').value.trim();send(`Halo HAI Tour & Travel, saya ingin memesan.\nNama: ${$('#k-nama').value}\nLayanan: ${$('#k-layanan').value}\nTanggal: ${tgl($('#k-tgl').value)}\nPeserta: ${$('#k-org').value} orang${c?'\nCatatan: '+c:''}`)};
+const nav=o=>{$('#nv').classList.toggle('on',o);$('#mb').setAttribute('aria-expanded',o)};
+$('#mb').onclick=()=>nav(!$('#nv').classList.contains('on'));
+document.addEventListener('click',e=>{const b=e.target.closest('[data-p],[data-s],[data-t],#x,#nv a');if(e.target==d)d.close();if(!b)return;
+ if(b.id=='x')d.close();else if(b.dataset.t)show(b.dataset.t);else if(b.dataset.s)book(b.dataset.s,b.dataset.n);
+ else if(b.dataset.p){const p=packs[b.dataset.p];d.innerHTML=`<img src="img/${p[1]}.jpg" alt="">${close}<div class="in"><h2 id="dt" style="font-size:32px">${p[0]}</h2><p>${p[2]}, contoh tujuan:</p><ul>${p[3].map(x=>`<li>${x}</li>`).join('')}</ul><button class="btn" data-s="Paket Wisata" data-n="Paket ${p[0]}, ${p[2]}">Pesan paket ini<i>${ic('ar')}</i></button></div>`;d.showModal()}
+ else nav(false)});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
