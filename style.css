@@ -1,8 +1,11 @@
+@font-face{font-family:"Plus Jakarta Sans";font-weight:400 700;font-display:swap;src:url(font/plus.woff2) format("woff2")}
+@font-face{font-family:"Source Serif 4";font-weight:700;font-display:swap;src:url(font/source.woff2) format("woff2")}
+@font-face{font-family:"Kaushan Script";font-weight:400;font-display:swap;src:url(font/kaushan.woff2) format("woff2")}
 :root{color-scheme:light;--navy:#0a1a2f;--navy2:#142b4d;--gold:#e5b04a;--pale:#f7d58c;--deep:#855809;--sand:#faf6ec;--ink:#14233a;--mute:#53607a;--line:#e5dcc8;--r:16px;--btn:linear-gradient(100deg,#f7d58c,#e0a53a)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:88px}
 body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
 h1{font-size:clamp(42px,6vw,76px);line-height:1}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px}
 .sc{font-family:"Kaushan Script",cursive;font-weight:400;color:var(--gold);display:block}
@@ -177,3 +180,7 @@ dl{margin:0;width:100%}dl div{border-top:1px solid var(--line);padding:14px 0}dt
 .day{list-style:none;margin:0;padding:0;display:grid;gap:12px}.day li{border-left:2px solid var(--gold);padding-left:14px}.day b{display:block;color:var(--deep);font-size:14px}
 @media(max-width:900px){.grp,.local,.air{grid-template-columns:1fr}.lpic{min-height:300px}}
 @media(max-width:560px){.grp article{grid-template-columns:1fr}.grp img{height:190px}.air dl div{grid-template-columns:1fr;gap:2px}.page .brand small{display:none}.pk .im img{height:200px}}
+picture{display:contents}
+.pk article[hidden]{display:none}
+.hero .btn.o{background:#0a1a2f8c}
+@media(min-width:561px) and (max-width:1120px){.hero::after{background:linear-gradient(90deg,#062347f0,#07305cc7 48%,#07305c26 88%),linear-gradient(0deg,#0a1a2fa6,#0a1a2f00 26%)}.hero .sig{display:none}}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ptpunyapeluangstudio-arch.github.io/hai-tour-travel/sitemap.xml
