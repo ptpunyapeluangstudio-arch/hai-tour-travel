@@ -1,4 +1,4 @@
-// Interaksi website: menu, filter paket, kalkulator sewa, dan pesan WhatsApp
+// Interaksi website: menu, filter paket, formulir tiket, dan pesan WhatsApp
 {
 const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
 const WA=document.body.dataset.wa,NAMA=document.body.dataset.nama,rp=n=>'Rp '+n.toLocaleString('id-ID'),ic=n=>`<svg aria-hidden="true"><use href="#${n}"/></svg>`;
@@ -34,16 +34,8 @@ if(pk){const T=$$('#ptabs button'),pilih=c=>{T.forEach(b=>b.setAttribute('aria-p
 const sv=$('#sv');
 if(sv){const l=()=>{const s=simpan();$$('.lv').forEach(b=>b.setAttribute('aria-pressed',s.includes(b.dataset.l)));sv.innerHTML=(s.length?`Minta penawaran ${s.length} destinasi tersimpan`:'Tanya semua destinasi')+ic('ar')};
  $$('.lv').forEach(b=>b.onclick=()=>{const s=simpan();simpan(s.includes(b.dataset.l)?s.filter(x=>x!=b.dataset.l):[...s,b.dataset.l]);l()});l()}
-// Kalkulator sewa
-$$('.sewa').forEach(w=>{const f=$('form',w),x=n=>$(`[data-k=${n}]`,f),H=f.dataset,U=x('unit');let s;
- const opsi=()=>$$(`.fleet[data-s=${s}] button`,w);
- f.hitung=()=>{const b=opsi()[U.selectedIndex],n=Math.max(1,Math.min(30,Math.floor(+x('hari').value)||1)),a=x('antar').checked,dr=s=='driver',sh=dr&&x('durasi').value=='18',lk=dr&&x('area').value=='luar',h=+b.dataset.h+(sh?+H.seharian:0)+(lk?+H.luar:0),t=h*n+(a?+H.antar:0),pakai=`${sh?'Seharian (18 jam)':'12 jam'}, ${lk?'luar':'dalam'} kota`;
-  $('.tot b',f).textContent=rp(t);$('.tot p',f).textContent=`${b.dataset.n}, ${dr?`${sh?'seharian':'12 jam'} ${lk?'luar':'dalam'} kota, `:''}${rp(h)} x ${n} hari${a?' + antar jemput '+rp(+H.antar):''}`;
-  opsi().forEach(o=>o.setAttribute('aria-pressed',o==b));
-  return{baris:['Layanan: '+$(`.fleet[data-s=${s}]`,w).dataset.nama,'Unit: '+b.dataset.n,...(dr?['Pemakaian: '+pakai]:[]),`Lama: ${n} hari`,...(a?['Antar jemput di bandara: ya']:[]),'Estimasi: '+rp(t),'Apakah tersedia?']}};
- const ganti=v=>{const lama=U.value;s=v;$$('[data-s]',w).forEach(e=>e.hidden=e.dataset.s!=s);$$('[data-r]',w).forEach(b=>b.setAttribute('aria-pressed',b.dataset.r==s));U.innerHTML=opsi().map(b=>`<option>${b.dataset.n}</option>`).join('');if(opsi().some(b=>b.dataset.n==lama))U.value=lama;$('.syr',f).textContent=$(`.fleet[data-s=${s}]`,w).dataset.syarat;f.hitung()};
- $$('[data-r]',w).forEach(b=>b.onclick=()=>ganti(b.dataset.r));
- $$('.fleet button',w).forEach(b=>b.onclick=()=>{U.selectedIndex=opsi().indexOf(b);f.hitung();if(innerWidth<=1120)f.scrollIntoView()});
- f.addEventListener('input',f.hitung);
- const h=location.hash.slice(1);ganti($(`.fleet[data-s="${CSS.escape(h)}"]`,w)?h:w.dataset.awal)});
+// Tab tiket dan hotel
+$$('.tkt').forEach(w=>{const T=$$('[data-t]',w);T.forEach(b=>b.onclick=()=>{T.forEach(x=>x.setAttribute('aria-pressed',x==b));$$('form',w).forEach(f=>f.hidden=f.dataset.f!=b.dataset.t)})});
+// Tanggal pulang atau check-out tidak boleh sebelum tanggal pertama
+$$('[data-setelah]').forEach(e=>{const a=$('input[type=date]',e.form);a.addEventListener('change',()=>{if(!a.value)return;const t=new Date(a.value+'T00:00:00Z');if(e.name=='Check-out')t.setUTCDate(t.getUTCDate()+1);e.min=t.toISOString().slice(0,10);if(e.value&&e.value<e.min)e.value=''})});
 }

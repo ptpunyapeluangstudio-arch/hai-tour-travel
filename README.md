@@ -1,6 +1,6 @@
 # Website HAI Mr B Tour & Travel
 
-Semua isi website (paket, harga, armada, destinasi, kontak, legalitas) ada di `src/data.js`.
+Semua isi website (paket, harga, tiket, destinasi, kontak, legalitas) ada di `src/data.js`.
 
 1. Ubah data di `src/data.js`.
 2. Jalankan `node src/build.js` untuk membuat ulang semua halaman.
