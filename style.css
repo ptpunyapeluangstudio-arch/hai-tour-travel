@@ -278,3 +278,4 @@ details p a,.ktk a,.sempit a{display:inline-block;padding:3px 0}
 @media(max-width:560px){.pr b.hub{font-size:16px}.pr .btn{padding-inline:16px}}
 @media(max-width:560px){.tkt .tabs{display:grid;grid-template-columns:1fr 1fr}.tkt .tabs button{justify-content:center;padding-inline:10px}}
 .fts.satu{grid-template-columns:1fr}.fts.satu img{aspect-ratio:16/8}.nofoto{display:grid;place-items:center;aspect-ratio:3/2;border-radius:12px;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff}.nofoto svg{width:52px;height:52px;stroke-width:1.3}
+.pk img[src*="indramayu"]{object-position:50% 0}
