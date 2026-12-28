@@ -106,7 +106,7 @@ ${steps()}
 
 // ---------- paket ----------
 let j=[['paket.html','Paket wisata']];
-halaman('paket.html',{judul:`${P.length} Paket Wisata dari Cirebon | ${NAMA}`,des:'Paket wisata dari Cirebon: Kampung Seni Gegesik, keraton, batik, Kuningan, Majalengka, Indramayu, Banten, Yogyakarta, Bali, Lombok, dan ziarah.',aktif:'paket',jejak:j,isi:`${ph('merese','Paket wisata dari Cirebon',`${P.length} pilihan perjalanan, dari jalan-jalan sehari sampai liburan ke luar pulau. Semua rutenya masih bisa disesuaikan.`,j)}
+halaman('paket.html',{judul:`${P.length} Paket Wisata dari Cirebon | ${NAMA}`,des:'Paket wisata dari Cirebon: Gegesik, keraton, Kuningan, Majalengka, Indramayu, Banten, Jakarta, Bandung, Semarang, Yogyakarta, Bali, dan ziarah.',aktif:'paket',jejak:j,isi:`${ph('merese','Paket wisata dari Cirebon',`${P.length} pilihan perjalanan, dari jalan-jalan sehari sampai liburan ke luar pulau. Semua rutenya masih bisa disesuaikan.`,j)}
 <section class="terang" id="daftar"><div class="w"><h2 style="text-align:center;margin-bottom:26px">Pilih jenis perjalanan</h2><div class="tabs" id="ptabs" role="group" aria-label="Jenis paket">${Object.keys(JENIS).map((x,i)=>`<button data-c="${x}" data-t="${JENIS[x]}" aria-pressed="${!i}">${x}</button>`).join('')}</div><p class="pinfo" id="pinfo">${JENIS.Semua}</p><div class="pk" id="pk" data-filter>${P.map(kartu).join('')}</div>${CATP}</div></section>
 ${baca('band.html')}${steps()}`});
 for(const p of P){const [a,b,tips]=CERITA[p[0]],f=pakUrl(p),jj=[...j,['',p[0]]],lom=/Lombok|Gili|Rinjani|Tetebatu/.test(p[0]),serupa=P.filter(q=>q!=p&&q[5].some(t=>p[5].includes(t))).sort((x,y)=>(/Lombok|Gili|Rinjani|Tetebatu/.test(x[0])!=lom)-(/Lombok|Gili|Rinjani|Tetebatu/.test(y[0])!=lom)).slice(0,3),rom=p[5].includes('Rombongan');
