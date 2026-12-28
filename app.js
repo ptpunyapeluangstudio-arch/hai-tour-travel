@@ -6,9 +6,9 @@ const simpan=v=>{try{if(v)sessionStorage.setItem('suka',JSON.stringify(v));retur
 // Menu
 const nv=$('#nv'),mb=$('#mb'),hd=$('header'),solid=()=>hd.classList.toggle('solid',scrollY>120||nv.classList.contains('show')),dd=$$('.dd>button');
 mb.onclick=()=>{mb.setAttribute('aria-expanded',nv.classList.toggle('show'));solid()};
-dd.forEach(b=>b.onclick=()=>b.setAttribute('aria-expanded',b.ariaExpanded!='true'));
+dd.forEach(b=>b.onclick=()=>b.setAttribute('aria-expanded',b.getAttribute('aria-expanded')!='true'));
 document.addEventListener('click',e=>dd.forEach(b=>b.parentNode.contains(e.target)||b.setAttribute('aria-expanded',false)));
-document.addEventListener('keydown',e=>{if(e.key=='Escape')dd.forEach(b=>{if(b.ariaExpanded=='true'){b.setAttribute('aria-expanded',false);b.focus()}})});
+document.addEventListener('keydown',e=>{if(e.key=='Escape')dd.forEach(b=>{if(b.getAttribute('aria-expanded')=='true'){b.setAttribute('aria-expanded',false);b.focus()}})});
 addEventListener('scroll',solid,{passive:true});solid();
 // Pesan WhatsApp
 const d=$('#dlg');
